@@ -30,7 +30,7 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.contact": "contact",
 
     // Hero
-    "hero.badge": "Forward Deployment Engineer · Product Engineer",
+    "hero.badge": "Forward Deployed Engineer · Product Engineer",
     "hero.name": "박태준",
     "hero.description1": "고객 환경의 복잡한 문제를",
     "hero.description2":
@@ -117,7 +117,7 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.contact": "contact",
 
     // Hero
-    "hero.badge": "Forward Deployment Engineer · Product Engineer",
+    "hero.badge": "Forward Deployed Engineer · Product Engineer",
     "hero.name": "Taejun Park",
     "hero.description1": "I turn complex problems in customer environments",
     "hero.description2": "into products and deployments that work in practice.",

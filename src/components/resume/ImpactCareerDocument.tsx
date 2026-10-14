@@ -311,7 +311,7 @@ const content = {
       {
         name: "Pinta AI",
         period: "2026.10.12 - 현재",
-        role: "AI Security Forward Deployment Engineer",
+        role: "AI Security Forward Deployed Engineer",
         summary:
           "AI 에이전트의 도구 호출과 데이터 접근을 실행 단위로 추적하고 위험한 동작을 탐지·차단하는 보안 제품을 고객 환경에 배포하고 검증하는 역할로 합류했습니다.",
         cases: [
@@ -565,7 +565,7 @@ const content = {
       {
         name: "Pinta AI",
         period: "2026.10.12 - Present",
-        role: "AI Security Forward Deployment Engineer",
+        role: "AI Security Forward Deployed Engineer",
         summary:
           "Joined to deploy and validate a security product that traces AI-agent tool calls and data access at runtime and detects or blocks risky behavior in customer environments.",
         cases: [

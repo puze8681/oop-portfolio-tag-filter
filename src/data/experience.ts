@@ -4,7 +4,7 @@ export const experiencesData: LocalizedData<Experience[]> = {
   ko: [
     {
       company: "Pinta AI",
-      role: "AI Security Forward Deployment Engineer",
+      role: "AI Security Forward Deployed Engineer",
       period: "2026.10.12 - 현재",
       projects: [
         {
@@ -155,7 +155,7 @@ export const experiencesData: LocalizedData<Experience[]> = {
   en: [
     {
       company: "Pinta AI",
-      role: "AI Security Forward Deployment Engineer",
+      role: "AI Security Forward Deployed Engineer",
       period: "2026.10.12 - Present",
       projects: [
         {

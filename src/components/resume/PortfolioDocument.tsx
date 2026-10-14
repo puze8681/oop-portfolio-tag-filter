@@ -275,7 +275,7 @@ type Language = "ko" | "en";
 const ko = {
   statement: "복잡한 문제와 아이디어를\n실제로 운영되는 제품으로 만듭니다.",
   summary:
-    "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 불명확한 문제를 실제 사용되는 제품으로 만들어 온 Product Engineer입니다. 최근 Pinta AI에 AI Security Forward Deployment Engineer로 합류했습니다.",
+    "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 불명확한 문제를 실제 사용되는 제품으로 만들어 온 Product Engineer입니다. 최근 Pinta AI에 AI Security Forward Deployed Engineer로 합류했습니다.",
   capabilities: [
     [
       "고객 배포와 기술 검증",
@@ -320,7 +320,7 @@ const en = {
   statement:
     "I turn complex problems and ideas\ninto products that work in real operations.",
   summary:
-    "A product engineer who turns ambiguous problems into working products across mobile, backend, infrastructure, and AI workflows. I recently joined Pinta AI as an AI Security Forward Deployment Engineer.",
+    "A product engineer who turns ambiguous problems into working products across mobile, backend, infrastructure, and AI workflows. I recently joined Pinta AI as an AI Security Forward Deployed Engineer.",
   capabilities: [
     [
       "Deploy and validate with customers",
@@ -450,11 +450,11 @@ export default function PortfolioDocument({
     >
       <Page size="A4" style={styles.cover}>
         <Text style={styles.coverEyebrow}>
-          FORWARD DEPLOYMENT ENGINEER · PRODUCT ENGINEER
+          FORWARD DEPLOYED ENGINEER · PRODUCT ENGINEER
         </Text>
         <Text style={styles.coverName}>{profile.name[language]}</Text>
         <Text style={styles.coverRole}>
-          Forward Deployment Engineer · Product Engineer
+          Forward Deployed Engineer · Product Engineer
         </Text>
         <Text style={styles.coverStatement}>{t.statement}</Text>
         <Text style={styles.coverSummary}>{t.summary}</Text>
@@ -1028,7 +1028,7 @@ export default function PortfolioDocument({
               [
                 "2026.10.12 - 현재",
                 "Pinta AI",
-                "AI Security Forward Deployment Engineer",
+                "AI Security Forward Deployed Engineer",
               ],
               ["2026.07 - 2026.09", "하이퍼노바", "Product Engineer"],
               ["2021.12 - 2026.02", "화이트블록", "Developer"],
@@ -1040,7 +1040,7 @@ export default function PortfolioDocument({
               [
                 "2026.10.12 - Present",
                 "Pinta AI",
-                "AI Security Forward Deployment Engineer",
+                "AI Security Forward Deployed Engineer",
               ],
               ["2026.07 - 2026.09", "Hypernova", "Product Engineer"],
               ["2021.12 - 2026.02", "Whiteblock", "Developer"],

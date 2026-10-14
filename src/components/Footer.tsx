@@ -27,14 +27,14 @@ const connectLinks = [
 const sectionTexts = {
   ko: {
     tagline1: "고객 환경과 제품을 연결하는",
-    tagline2: "Forward Deployment Engineer",
+    tagline2: "Forward Deployed Engineer",
     navigation: "NAVIGATION",
     connect: "CONNECT",
     rights: "All rights reserved.",
     built: "Built with Next.js & Tailwind CSS",
   },
   en: {
-    tagline1: "Forward Deployment Engineer",
+    tagline1: "Forward Deployed Engineer",
     tagline2: "connecting customer environments, products, and AI security",
     navigation: "NAVIGATION",
     connect: "CONNECT",

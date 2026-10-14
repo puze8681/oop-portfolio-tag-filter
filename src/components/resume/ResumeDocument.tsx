@@ -173,7 +173,7 @@ type Copy = {
 const copy: Record<Language, Copy> = {
   ko: {
     summary:
-      "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 온 7년차 Product Engineer입니다. 불명확한 문제를 0→1 제품으로 정의하고 출시와 고객 도입, 장기 운영까지 책임져 왔으며, 최근 Pinta AI에 AI Security Forward Deployment Engineer로 합류했습니다.",
+      "모바일을 중심으로 백엔드·인프라·AI 워크플로를 연결해 온 7년차 Product Engineer입니다. 불명확한 문제를 0→1 제품으로 정의하고 출시와 고객 도입, 장기 운영까지 책임져 왔으며, 최근 Pinta AI에 AI Security Forward Deployed Engineer로 합류했습니다.",
     capabilities: [
       [
         "고객 배포와 기술 검증",
@@ -199,7 +199,7 @@ const copy: Record<Language, Copy> = {
     companies: [
       {
         name: "Pinta AI",
-        role: "AI Security Forward Deployment Engineer",
+        role: "AI Security Forward Deployed Engineer",
         period: "2026.10.12 - 현재",
         projects: [
           {
@@ -342,7 +342,7 @@ const copy: Record<Language, Copy> = {
   },
   en: {
     summary:
-      "A product engineer with seven years of experience connecting mobile, backend, infrastructure, and AI workflows. I turn ambiguous problems into zero-to-one products and own them through launch, adoption, and long-term operations. I recently joined Pinta AI as an AI Security Forward Deployment Engineer.",
+      "A product engineer with seven years of experience connecting mobile, backend, infrastructure, and AI workflows. I turn ambiguous problems into zero-to-one products and own them through launch, adoption, and long-term operations. I recently joined Pinta AI as an AI Security Forward Deployed Engineer.",
     capabilities: [
       [
         "Customer deployment and validation",
@@ -368,7 +368,7 @@ const copy: Record<Language, Copy> = {
     companies: [
       {
         name: "Pinta AI",
-        role: "AI Security Forward Deployment Engineer",
+        role: "AI Security Forward Deployed Engineer",
         period: "2026.10.12 - Present",
         projects: [
           {
@@ -548,7 +548,7 @@ function Header({ language }: { language: Language }) {
 
 function Footer({ language }: { language: Language }) {
   return (
-    <DocumentFooter language={language} label="Forward Deployment Engineer" />
+    <DocumentFooter language={language} label="Forward Deployed Engineer" />
   );
 }
 
