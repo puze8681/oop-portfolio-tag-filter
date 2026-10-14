@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { getAllProjects, getProjectBySlug } from "@/data";
 import ProjectPageClient from "./ProjectPageClient";
+import { createPageMetadata } from "@/lib/siteMetadata";
 
 // Static export를 위한 경로 생성
 export async function generateStaticParams() {
@@ -25,10 +26,15 @@ export async function generateMetadata({
     };
   }
 
-  return {
+  const image = project.images?.[0] ?? project.portfolioImages?.[0];
+
+  return createPageMetadata({
     title: `${project.title} | 박태준 포트폴리오`,
     description: project.description,
-  };
+    path: `/portfolio/${project.slug}`,
+    image: image?.src,
+    imageAlt: image?.alt,
+  });
 }
 
 export default async function ProjectDetailPage({

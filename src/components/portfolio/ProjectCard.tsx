@@ -2,15 +2,20 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ExternalLink } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Project } from "@/data/types";
 
 interface ProjectCardProps {
   project: Project;
   language: "ko" | "en";
+  headingTag: "h2" | "h4";
 }
 
-export default function ProjectCard({ project, language }: ProjectCardProps) {
+export default function ProjectCard({
+  project,
+  language,
+  headingTag: Heading,
+}: ProjectCardProps) {
   const viewDetailsText = language === "ko" ? "상세 보기" : "View Details";
 
   // 첫 번째 이미지 가져오기
@@ -32,14 +37,19 @@ export default function ProjectCard({ project, language }: ProjectCardProps) {
           />
         </div>
       ) : (
-        <div className="relative aspect-video rounded-lg overflow-hidden bg-[var(--bg-inset)] border border-[var(--bg-surface)] flex items-center justify-center">
+        <div
+          aria-hidden="true"
+          className="relative aspect-video rounded-lg overflow-hidden bg-[var(--bg-inset)] border border-[var(--bg-surface)] flex items-center justify-center"
+        >
           <div className="absolute -top-10 -right-6 w-32 h-32 rounded-full bg-[var(--accent-cyan)]/10" />
           <div className="absolute -bottom-12 -left-8 w-40 h-40 rounded-full bg-[var(--accent-cyan)]/5" />
           <div className="relative flex flex-col items-center gap-2 text-center px-6">
             <span className="font-mono text-4xl md:text-5xl font-bold text-[var(--accent-cyan)]/70">
               {project.title.charAt(0).toUpperCase()}
             </span>
-            <span className="font-mono text-xs text-[var(--text-muted)] tracking-wider uppercase">
+            <span
+              className={`font-mono text-xs text-[var(--text-muted)] ${language === "ko" ? "tracking-normal" : "tracking-wider uppercase"}`}
+            >
               {project.tag}
             </span>
           </div>
@@ -61,9 +71,9 @@ export default function ProjectCard({ project, language }: ProjectCardProps) {
       </div>
 
       {/* 제목 */}
-      <h3 className="text-lg font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-cyan)] transition-colors">
+      <Heading className="text-lg font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-cyan)] transition-colors">
         {project.title}
-      </h3>
+      </Heading>
 
       {/* 기간 */}
       <span className="font-mono text-xs text-[var(--text-muted)]">
@@ -94,7 +104,7 @@ export default function ProjectCard({ project, language }: ProjectCardProps) {
 
       {/* 상세 보기 링크 */}
       <div className="flex items-center gap-1 text-sm text-[var(--accent-cyan)] group-hover:underline mt-2">
-        <ExternalLink className="w-3.5 h-3.5" />
+        <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
         {viewDetailsText}
       </div>
     </Link>

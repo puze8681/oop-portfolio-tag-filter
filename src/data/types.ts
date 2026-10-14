@@ -80,7 +80,7 @@ export interface Project {
   hasDesignImages?: boolean;
   hasAppDesignImages?: boolean;
   hasHighlights?: string;
-  hasPdfFile?: boolean;
+  pdfFile?: string;
 }
 
 export interface MajorProject extends Project {

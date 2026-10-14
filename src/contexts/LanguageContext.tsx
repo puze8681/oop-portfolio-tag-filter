@@ -1,6 +1,13 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState, ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  ReactNode,
+} from "react";
+import { readPreference, writePreference } from "@/utils/preferences";
 
 type Language = "ko" | "en";
 
@@ -10,7 +17,9 @@ interface LanguageContextType {
   t: (key: string) => string;
 }
 
-const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+const LanguageContext = createContext<LanguageContextType | undefined>(
+  undefined,
+);
 
 const translations: Record<Language, Record<string, string>> = {
   ko: {
@@ -21,12 +30,15 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.contact": "contact",
 
     // Hero
-    "hero.badge": "Product Engineer · Mobile & AI",
+    "hero.badge": "Forward Deployment Engineer · Product Engineer",
     "hero.name": "박태준",
-    "hero.description1": "복잡한 문제와 아이디어를",
-    "hero.description2": "실제로 운영되는 제품으로 만드는 Product Engineer입니다.",
-    "hero.description3": "7년간 모바일 앱을 중심으로 웹·백엔드, AI/AX, 인프라까지 연결하며",
-    "hero.description4": "0→1 출시부터 장기 운영과 개선까지 제품의 전체 생애주기를 다뤄왔습니다.",
+    "hero.description1": "고객 환경의 복잡한 문제를",
+    "hero.description2":
+      "실제로 운영되는 제품과 배포로 연결하는 엔지니어입니다.",
+    "hero.description3":
+      "7년간 모바일 제품을 중심으로 웹·백엔드·인프라·AI/AX를 다뤘고,",
+    "hero.description4":
+      "Pinta AI에 고객 PoC·연동·검증을 담당하는 AI Security FDE로 합류했습니다.",
     "hero.cta.projects": "대표 작업 보기",
     "hero.cta.contact": "연락하기",
 
@@ -37,7 +49,7 @@ const translations: Record<Language, Record<string, string>> = {
     "dashboard.awards": "수상",
     "dashboard.years": "년차",
     "dashboard.count": "개",
-    "dashboard.current": "현재 작업중",
+    "dashboard.current": "현재 작업 중",
     "dashboard.techHighlights": "기술 하이라이트",
     "dashboard.achievements": "최근 성과",
 
@@ -54,7 +66,8 @@ const translations: Record<Language, Record<string, string>> = {
     // Skills
     "skills.label": "TECH STACK",
     "skills.title": "기술 스택",
-    "skills.description": "프로젝트 요구사항에 맞춰 빠르게 학습하고 실무에 적용해온 기술들",
+    "skills.description":
+      "프로젝트 요구사항에 맞춰 빠르게 학습하고 실무에 적용해온 기술들",
     "skills.awards": "수상 내역",
     "skills.activities": "주요 활동",
     "skills.certifications": "자격증",
@@ -67,14 +80,17 @@ const translations: Record<Language, Record<string, string>> = {
     "about.projectsCompleted": "Projects Completed",
     "about.awardsWon": "Awards Won",
     "about.strength1.title": "모바일 개발 중심",
-    "about.strength1.desc": "2017년부터 iOS, Android 네이티브 앱 개발을 시작했고, 현재는 주로 Flutter로 크로스 플랫폼 앱을 개발하고 있습니다. 필요한 경우 React 웹이나 Python 서버 작업도 진행합니다.",
+    "about.strength1.desc":
+      "2017년부터 iOS, Android 네이티브 앱 개발을 시작했고, 현재는 주로 Flutter로 크로스 플랫폼 앱을 개발하고 있습니다. 필요한 경우 React 웹이나 Python 서버 작업도 진행합니다.",
     "about.strength2.title": "프로젝트에 맞춰 기술 학습",
-    "about.strength2.desc": "프로젝트 요구사항에 따라 Flutter, Kotlin, Swift, React 등 필요한 기술을 학습하며 적용해왔습니다. 새로운 기술이 필요하면 문서와 예제를 보며 빠르게 익히는 편입니다.",
+    "about.strength2.desc":
+      "프로젝트 요구사항에 따라 Flutter, Kotlin, Swift, React 등 필요한 기술을 학습하며 적용해왔습니다. 새로운 기술이 필요하면 문서와 예제를 보며 빠르게 익히는 편입니다.",
     "about.strength3.title": "혼자서도, 팀에서도",
-    "about.strength3.desc": "소규모 프로젝트는 기획부터 배포까지 혼자 진행한 경험이 있고, 잇츠밀/잇츠미처럼 4년간 팀 단위로 개발한 경험도 있습니다. Jira, Figma, Slack 등 협업 툴 사용에 익숙합니다.",
+    "about.strength3.desc":
+      "소규모 프로젝트는 기획부터 배포까지 혼자 진행한 경험이 있고, 잇츠밀/잇츠미처럼 4년간 팀 단위로 개발한 경험도 있습니다. Jira, Figma, Slack 등 협업 툴 사용에 익숙합니다.",
     "about.edu1.name": "한국외국어대학교",
-    "about.edu1.major": "컴퓨터 공학부",
-    "about.edu1.period": "2020.03 - 현재 재학중",
+    "about.edu1.major": "컴퓨터공학부",
+    "about.edu1.period": "2020.03 - 현재 재학 중",
     "about.edu2.name": "선린인터넷고등학교",
     "about.edu2.major": "소프트웨어 개발 및 프로그래밍",
     "about.edu2.period": "2016.03 - 2019.02",
@@ -101,12 +117,14 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.contact": "contact",
 
     // Hero
-    "hero.badge": "Product Engineer · Mobile & AI",
+    "hero.badge": "Forward Deployment Engineer · Product Engineer",
     "hero.name": "Taejun Park",
-    "hero.description1": "I turn complex problems and ideas",
-    "hero.description2": "into products people can actually use and operate.",
-    "hero.description3": "Across 7 years, I have connected mobile, web, backend, AI/AX, and infrastructure,",
-    "hero.description4": "working across the full product lifecycle from zero-to-one delivery to long-term improvement.",
+    "hero.description1": "I turn complex problems in customer environments",
+    "hero.description2": "into products and deployments that work in practice.",
+    "hero.description3":
+      "Across 7 years, I have connected mobile, web, backend, infrastructure, and AI/AX,",
+    "hero.description4":
+      "and recently joined Pinta AI as an AI Security FDE focused on customer PoCs and integrations.",
     "hero.cta.projects": "View Selected Work",
     "hero.cta.contact": "Contact Me",
 
@@ -134,7 +152,8 @@ const translations: Record<Language, Record<string, string>> = {
     // Skills
     "skills.label": "TECH STACK",
     "skills.title": "Tech Stack",
-    "skills.description": "Technologies I've quickly learned and applied to meet project requirements",
+    "skills.description":
+      "Technologies I've quickly learned and applied to meet project requirements",
     "skills.awards": "Awards",
     "skills.activities": "Activities",
     "skills.certifications": "Certifications",
@@ -147,13 +166,16 @@ const translations: Record<Language, Record<string, string>> = {
     "about.projectsCompleted": "Projects Completed",
     "about.awardsWon": "Awards Won",
     "about.strength1.title": "Mobile-First Development",
-    "about.strength1.desc": "Started iOS and Android native development in 2017, now mainly building cross-platform apps with Flutter. Also work on React web and Python server when needed.",
+    "about.strength1.desc":
+      "Started iOS and Android native development in 2017, now mainly building cross-platform apps with Flutter. Also work on React web and Python server when needed.",
     "about.strength2.title": "Learning Tech for Projects",
-    "about.strength2.desc": "I've learned and applied Flutter, Kotlin, Swift, React based on project needs. When new tech is required, I quickly pick it up through docs and examples.",
+    "about.strength2.desc":
+      "I've learned and applied Flutter, Kotlin, Swift, React based on project needs. When new tech is required, I quickly pick it up through docs and examples.",
     "about.strength3.title": "Solo or Team Player",
-    "about.strength3.desc": "I've handled small projects from planning to deployment alone, and also worked in teams for 4 years on projects like ItsMeal/ItsMe. Comfortable with Jira, Figma, Slack.",
+    "about.strength3.desc":
+      "I've handled small projects from planning to deployment alone, and also worked in teams for 4 years on projects like ItsMeal/ItsMe. Comfortable with Jira, Figma, Slack.",
     "about.edu1.name": "Hankuk University of Foreign Studies",
-    "about.edu1.major": "Computer Science",
+    "about.edu1.major": "Division of Computer Engineering",
     "about.edu1.period": "2020.03 - Present",
     "about.edu2.name": "Sunrin Internet High School",
     "about.edu2.major": "Software Development & Programming",
@@ -162,7 +184,8 @@ const translations: Record<Language, Record<string, string>> = {
     // Contact
     "contact.label": "CONTACT",
     "contact.title": "Contact",
-    "contact.description1": "I welcome project inquiries and collaboration proposals.",
+    "contact.description1":
+      "I welcome project inquiries and collaboration proposals.",
     "contact.description2": "Feel free to reach out anytime.",
 
     // Footer
@@ -181,8 +204,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     setMounted(true);
-    const stored = localStorage.getItem("language") as Language | null;
-    if (stored) {
+    const stored = readPreference("language");
+    if (stored === "ko" || stored === "en") {
       setLanguage(stored);
     }
   }, []);
@@ -190,7 +213,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (mounted) {
       document.documentElement.setAttribute("lang", language);
-      localStorage.setItem("language", language);
+      writePreference("language", language);
     }
   }, [language, mounted]);
 

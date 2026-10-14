@@ -3,6 +3,25 @@ import { Experience, LocalizedData } from "./types";
 export const experiencesData: LocalizedData<Experience[]> = {
   ko: [
     {
+      company: "Pinta AI",
+      role: "AI Security Forward Deployment Engineer",
+      period: "2026.10.12 - 현재",
+      projects: [
+        {
+          name: "AI 에이전트 런타임 보안 고객 배포",
+          period: "2026.10.12 - 현재",
+          description:
+            "AI 에이전트의 도구 호출과 데이터 접근을 실행 단위로 추적하고 위험한 동작을 탐지·차단하는 보안 제품의 고객 배포",
+          tasks: [
+            "고객 환경의 PoC 성공 기준과 검증 시나리오를 설계하고 수집 서버·에이전트 트래픽·탐지 룰을 연동하는 역할로 합류",
+            "CISO·보안 엔지니어링·AI 플랫폼 담당자와의 기술 미팅에서 아키텍처, 탐지 근거, 오탐과 성능 이슈를 검증하는 역할",
+            "고객사 IdP·보안 스택·배포 파이프라인의 연동 문제를 분석하고 필요한 스크립트와 커스텀 설정을 구현하는 역할",
+            "신규 에이전트·MCP·공개 보안 사고를 조사하고 현장 요구를 탐지 로직과 제품 우선순위로 연결하는 역할",
+          ],
+        },
+      ],
+    },
+    {
       company: "하이퍼노바",
       role: "Product Engineer",
       period: "2026.07 - 2026.09",
@@ -10,12 +29,13 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "헤이링(Heyring) AI",
           period: "2026.07 - 2026.09",
-          description: "예약된 시간에 AI 튜터와 통화하고 맞춤형 피드백을 받는 AI 전화 기반 언어 학습 서비스",
+          description:
+            "예약된 시간에 AI 튜터와 통화하고 맞춤형 피드백을 받는 AI 전화 기반 언어 학습 서비스",
           tasks: [
             "입사 직후 모바일 CI/CD를 구축·개선해 빌드 시간을 21분대에서 6분대로 약 71% 단축",
             "영어 전용 학습 경험을 일본어까지 확장하고, 단어·표현을 드래그해 저장·학습하는 기능 개발",
             "예약 통화 처리의 병목을 분석하고 스케줄러·디스패처·큐·통화 실행 워커로 역할을 분리한 인프라 개선 설계",
-            "Flutter 앱부터 백엔드·인프라까지 제품 요구사항을 통합 구현",
+            "Flutter 앱의 학습 기능·배포 개선과 예약 통화 처리 인프라 설계를 연결해 수행",
           ],
         },
       ],
@@ -28,7 +48,8 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "잇츠미 - It'sMe 대학 생활 통합 서비스 2.0",
           period: "2021.12 - 2026.02",
-          description: "서비스와 고객사가 없던 단계에서 시작해 첫 대학 고객 도입으로 이어진 대학 생활 통합 서비스",
+          description:
+            "서비스와 고객사가 없던 단계에서 시작해 첫 대학 고객 도입으로 이어진 대학 생활 통합 서비스",
           tasks: [
             "입사 직후 2개월간 Flutter 기반 앱을 개발해 첫 버전을 출시",
             "출시와 함께 한국외국어대학교를 첫 고객사로 확보하는 제품 기반 마련",
@@ -40,7 +61,8 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "잇츠밀 - It's Meal",
           period: "2022.02 - 2026.02",
-          description: "외부 POS·키오스크 연동 과제에서 출발해 자체 제품으로 구축한 매장 운영 통합 솔루션",
+          description:
+            "외부 POS·키오스크 연동 과제에서 출발해 자체 제품으로 구축한 매장 운영 통합 솔루션",
           tasks: [
             "외부 솔루션 연동보다 자체 구축이 적합하다고 판단해 신규 제품으로 설계·개발",
             "잇츠미와 함께 13개 대학에 도입되고 100개 이상 매장·300대 이상 기기에서 운영 (2026.02 기준)",
@@ -50,19 +72,22 @@ export const experiencesData: LocalizedData<Experience[]> = {
         },
         {
           name: "베리어프리 키오스크",
-          period: "2024.10 ~ 2025.08",
-          description: "NIA(한국지능정보사회진흥원) 검증 통과 베리어프리 키오스크",
+          period: "2024.10 - 2025.08",
+          description:
+            "NIA(한국지능정보사회진흥원) 검증 통과 베리어프리 키오스크",
           tasks: [
             "초도미팅부터 검증서 발급까지 전 과정 리드",
-            "시각/청각/신체 접근성 기능 구현 (TTS, 수어 안내, 휠체어 높이 조절 등)",
+            "시각·청각·신체 접근성 기능 구현 (TTS, 수어 안내, 휠체어 사용자 대응 낮은 자세 모드 등)",
             "시험평가기관 적합 판정 및 NIA 검증시험 통과",
           ],
         },
         {
           name: "윤잇 - yunit",
-          period: "2025.08 ~ 2025.11",
+          period: "2025.08 - 2025.11",
           description: "프리미엄 샐러드 브랜드 윤잇의 공식 어플리케이션",
-          tasks: ["프리미엄 샐러드 브랜드 윤잇의 공식 어플리케이션 개발을 담당하여 출시"],
+          tasks: [
+            "프리미엄 샐러드 브랜드 윤잇의 공식 어플리케이션 개발을 담당하여 출시",
+          ],
         },
       ],
     },
@@ -86,7 +111,9 @@ export const experiencesData: LocalizedData<Experience[]> = {
           name: "React-Native 로플랫 SDK 샘플 앱",
           period: "2021.08",
           description: "고객사를 위한 SDK 탑재 샘플 앱",
-          tasks: ["Native로 제작된 SDK를 탑재한 React-Native 샘플 앱의 Android 개발 담당"],
+          tasks: [
+            "Native로 제작된 SDK를 탑재한 React-Native 샘플 앱의 Android 개발 담당",
+          ],
         },
       ],
     },
@@ -98,7 +125,8 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "OKIT - 라이프로깅 서비스",
           period: "2019.12 - 2020.08",
-          description: "팀 프로젝트 (Android 1인, Backend 2인, PM 및 디자인 1인)",
+          description:
+            "팀 프로젝트 (Android 1인, Backend 2인, PM 및 디자인 1인)",
           tasks: [
             "Kotlin을 사용하여 Android 앱 개발 (1인 개발)",
             "Google, Facebook 회원가입, 구글맵, 푸시알림, 채팅, 방문 장소 기록 등 개발",
@@ -126,6 +154,25 @@ export const experiencesData: LocalizedData<Experience[]> = {
   ],
   en: [
     {
+      company: "Pinta AI",
+      role: "AI Security Forward Deployment Engineer",
+      period: "2026.10.12 - Present",
+      projects: [
+        {
+          name: "Customer Deployment for AI Agent Runtime Security",
+          period: "2026.10.12 - Present",
+          description:
+            "Customer deployment of a security product that traces AI-agent tool calls and data access at runtime and detects or blocks risky behavior",
+          tasks: [
+            "Joined to define PoC success criteria and validation scenarios and own collector, agent-traffic, and detection-rule integration in customer environments",
+            "Role scope includes technical discussions with CISOs, security engineering leaders, and AI platform teams on architecture, evidence, false positives, and performance",
+            "Role scope includes resolving IdP, security-stack, and deployment-pipeline integrations through targeted scripts and custom configuration",
+            "Role scope includes researching agent and MCP behavior and public incidents, then translating field findings into detection logic and product priorities",
+          ],
+        },
+      ],
+    },
+    {
       company: "Hypernova",
       role: "Product Engineer",
       period: "2026.07 - 2026.09",
@@ -133,12 +180,13 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "Heyring AI",
           period: "2026.07 - 2026.09",
-          description: "AI phone-based language-learning service with scheduled tutor calls and personalized feedback",
+          description:
+            "AI phone-based language-learning service with scheduled tutor calls and personalized feedback",
           tasks: [
             "Introduced and optimized mobile CI/CD immediately after joining, reducing build time from 21 minutes to 6 minutes (about 71%)",
             "Expanded the English-only experience to Japanese and built drag-to-save learning for words and expressions",
             "Designed a scheduled-call architecture separating the scheduler, dispatcher, queue, and call-execution workers to remove bottlenecks",
-            "Delivered product requirements across Flutter, backend, and infrastructure",
+            "Connected Flutter learning features and delivery improvements with scheduled-call infrastructure design",
           ],
         },
       ],
@@ -151,7 +199,8 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "ItsMe - Campus Life Platform 2.0",
           period: "2021.12 - 2026.02",
-          description: "A zero-to-one campus-life platform that grew from no service or customers to its first university customer",
+          description:
+            "A zero-to-one campus-life platform that grew from no service or customers to its first university customer",
           tasks: [
             "Built and launched the first Flutter app within two months of joining",
             "Established the product foundation that secured HUFS as the first customer",
@@ -163,7 +212,8 @@ export const experiencesData: LocalizedData<Experience[]> = {
         {
           name: "ItsMeal - It's Meal",
           period: "2022.02 - 2026.02",
-          description: "An integrated store-operations product created from an external POS and kiosk integration task",
+          description:
+            "An integrated store-operations product created from an external POS and kiosk integration task",
           tasks: [
             "Chose to build in-house instead of depending on external integrations and designed the new product",
             "Deployed alongside ItsMe across 13 universities, 100+ stores, and 300+ installed devices (as of Feb 2026)",
@@ -173,19 +223,22 @@ export const experiencesData: LocalizedData<Experience[]> = {
         },
         {
           name: "Barrier-Free Kiosk",
-          period: "2024.10 ~ 2025.08",
-          description: "NIA (National Information Society Agency) certified barrier-free kiosk",
+          period: "2024.10 - 2025.08",
+          description:
+            "NIA (National Information Society Agency) certified barrier-free kiosk",
           tasks: [
             "Led entire process from initial meeting to certification",
-            "Implemented accessibility features (TTS, sign language, wheelchair height adjustment)",
+            "Implemented accessibility features including TTS, sign-language guidance, and a low-position mode for wheelchair users",
             "Passed testing agency evaluation and NIA certification",
           ],
         },
         {
           name: "Yooneat - yunit",
-          period: "2025.08 ~ 2025.11",
+          period: "2025.08 - 2025.11",
           description: "Official app for premium salad brand Yooneat",
-          tasks: ["Developed and launched the official app for premium salad brand Yooneat"],
+          tasks: [
+            "Developed and launched the official app for premium salad brand Yooneat",
+          ],
         },
       ],
     },
@@ -209,7 +262,9 @@ export const experiencesData: LocalizedData<Experience[]> = {
           name: "React-Native Loplat SDK Sample App",
           period: "2021.08",
           description: "SDK sample app for clients",
-          tasks: ["Developed Android part of React-Native sample app with native SDK"],
+          tasks: [
+            "Developed Android part of React-Native sample app with native SDK",
+          ],
         },
       ],
     },
@@ -262,6 +317,7 @@ export const experienceSectionTexts: LocalizedData<{
   en: {
     label: "Experience",
     title: "Experience",
-    description: "Development experience built through various projects since 2018",
+    description:
+      "Development experience built across diverse projects over 7 years",
   },
 };

@@ -3,14 +3,14 @@ import { Education, Strength, Stat, LocalizedData } from "./types";
 export const educationData: LocalizedData<Education[]> = {
   ko: [
     {
+      name: "한국외국어대학교",
+      major: "컴퓨터공학부",
+      period: "2020.03 - 현재 재학 중",
+    },
+    {
       name: "소프트웨어 마에스트로 9기",
       major: "과학기술정보통신부 주관 SW 인재 양성 프로그램",
       period: "2018.06 - 2018.12",
-    },
-    {
-      name: "한국외국어대학교",
-      major: "컴퓨터 공학부",
-      period: "2020.03 - 현재 재학 중",
     },
     {
       name: "선린인터넷고등학교",
@@ -20,14 +20,14 @@ export const educationData: LocalizedData<Education[]> = {
   ],
   en: [
     {
+      name: "Hankuk University of Foreign Studies",
+      major: "Division of Computer Engineering",
+      period: "2020.03 - Present",
+    },
+    {
       name: "SW Maestro 9th",
       major: "SW Talent Program by Ministry of Science and ICT",
       period: "2018.06 - 2018.12",
-    },
-    {
-      name: "Hankuk University of Foreign Studies",
-      major: "Computer Science",
-      period: "2020.03 - Present",
     },
     {
       name: "Sunrin Internet High School",
@@ -76,13 +76,13 @@ export const strengthsData: LocalizedData<Strength[]> = {
 
 export const statsData: LocalizedData<Stat[]> = {
   ko: [
-    { value: "7", label: "Years Experience" },
-    { value: "20+", label: "Projects Completed" },
-    { value: "8", label: "Awards Won" },
+    { value: "7", label: "개발 경력(년)" },
+    { value: "20+", label: "제품·프로젝트" },
+    { value: "8", label: "수상" },
   ],
   en: [
     { value: "7", label: "Years Experience" },
-    { value: "20+", label: "Projects Completed" },
+    { value: "20+", label: "Products & Projects" },
     { value: "8", label: "Awards Won" },
   ],
 };

@@ -1,48 +1,40 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: "Pretendard";
-  src: url("/fonts/Pretendard-Regular.otf") format("opentype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Pretendard";
-  src: url("/fonts/Pretendard-Bold.otf") format("opentype");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
+@theme {
+  --font-sans: "Pretendard Variable", "Pretendard", ui-sans-serif, system-ui,
+    sans-serif;
+  --font-mono: "JetBrains Mono", "Pretendard Variable", "Pretendard",
+    ui-monospace, monospace;
 }
 
 /* Dark mode (default) */
 :root,
 [data-theme="dark"] {
-  --accent-cyan: #22D3EE;
-  --bg-inset: #0F172A;
-  --bg-primary: #0A0F1C;
-  --bg-surface: #1E293B;
-  --text-muted: #64748B;
-  --text-primary: #F8FAFC;
-  --text-secondary: #CBD5E1;
-  --text-tertiary: #94A3B8;
+  --accent-cyan: #22d3ee;
+  --bg-inset: #0f172a;
+  --bg-primary: #0a0f1c;
+  --bg-surface: #1e293b;
+  --text-muted: #94a3b8;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
 }
 
 /* Light mode */
 [data-theme="light"] {
-  --accent-cyan: #0891B2;
-  --bg-inset: #F1F5F9;
-  --bg-primary: #FFFFFF;
-  --bg-surface: #E2E8F0;
-  --text-muted: #94A3B8;
-  --text-primary: #0F172A;
+  --accent-cyan: #155e75;
+  --bg-inset: #f1f5f9;
+  --bg-primary: #ffffff;
+  --bg-surface: #e2e8f0;
+  --text-muted: #475569;
+  --text-primary: #0f172a;
   --text-secondary: #334155;
-  --text-tertiary: #64748B;
+  --text-tertiary: #475569;
 }
 
 @layer base {
-  html, body {
+  html,
+  body {
     height: 100%;
     font-size: 16px;
     -webkit-font-smoothing: antialiased;
@@ -72,34 +64,30 @@
     text-wrap: pretty;
   }
 
-  .font-mono {
-    font-family: "JetBrains Mono", "Pretendard", monospace;
-  }
-
-  .font-sans {
-    font-family: "Pretendard", "Inter", sans-serif;
-  }
-
-  .material-symbols-outlined {
-    font-family: "Material Symbols Outlined";
-    font-weight: normal;
-    font-style: normal;
-    font-size: 24px;
-    line-height: 1;
-    letter-spacing: normal;
-    text-transform: none;
-    display: inline-block;
-    white-space: nowrap;
-    word-wrap: normal;
-    direction: ltr;
-    -webkit-font-feature-settings: "liga";
-    font-feature-settings: "liga";
-    -webkit-font-smoothing: antialiased;
-  }
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Responsive container padding */

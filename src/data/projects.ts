@@ -43,14 +43,15 @@ export const itsmeDesignImages: ProjectImage[] = [
 // 베리어프리 키오스크 링크
 export const barrierFreeLinks = {
   landing: "https://barrierfree.itsme.id/",
-  manual: "/files/itsmeal/붙임3_사용자 취급 설명서_(주)화이트블록_잇츠미 배리어프리 키오스크_ITSME-BK1.pdf",
+  manual:
+    "/files/itsmeal/붙임3_사용자 취급 설명서_(주)화이트블록_잇츠미 배리어프리 키오스크_ITSME-BK1.pdf",
 };
 
 // 베리어프리 키오스크 NIA 검증
 export const barrierFreeProjectData: LocalizedData<BarrierFreeProject> = {
   ko: {
     title: "베리어프리 키오스크 NIA 검증",
-    period: "10개월 (초도미팅 ~ 검증서 발급)",
+    period: "10개월 (초도 미팅부터 검증서 발급까지)",
     certification: "NIA 한국지능정보사회진흥원 검증 통과",
     description:
       "시험평가기관 적합 판정 및 NIA(한국지능정보사회진흥원) 검증시험을 통과하여 검증서를 발급받은 베리어프리 키오스크입니다. 초도미팅부터 검증서 발급까지 전 과정을 리드하여 10개월간 개발을 진행했습니다.",
@@ -84,13 +85,18 @@ export const barrierFreeProjectData: LocalizedData<BarrierFreeProject> = {
       },
       {
         category: "검증 프로세스",
-        items: ["시험평가기관 적합 판정", "NIA 검증시험 통과", "검증서 발급 완료", "전 과정 리드"],
+        items: [
+          "시험평가기관 적합 판정",
+          "NIA 검증시험 통과",
+          "검증서 발급 완료",
+          "전 과정 리드",
+        ],
       },
     ],
   },
   en: {
     title: "Barrier-Free Kiosk NIA Certification",
-    period: "10 months (Initial meeting ~ Certification)",
+    period: "10 months (initial meeting to certification)",
     certification: "NIA Korea Certification Passed",
     description:
       "A barrier-free kiosk that passed the NIA (National Information Society Agency) certification test. Led the entire process from initial meeting to certification issuance over 10 months.",
@@ -116,7 +122,7 @@ export const barrierFreeProjectData: LocalizedData<BarrierFreeProject> = {
       {
         category: "Physical Accessibility",
         items: [
-          "Low posture mode (wheelchair user support)",
+          "Low-position UI mode for wheelchair users",
           "Enlarged touch areas",
           "Proximity sensor (1m detection)",
           "Enhanced outline thickness (0.5→1, 1.5→2)",
@@ -341,12 +347,18 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       slug: "itsmeal",
       tag: "Flutter",
       title: "잇츠밀 - It's Meal",
-      period: "2022.02 ~ 2026.02",
+      period: "2022.02 - 2026.02",
       description:
         "외부 POS·키오스크 연동 과정에서 자체 구축이 더 적합하다고 판단해 새로 만든 매장 운영 플랫폼입니다. 계획에 없던 제품을 잇츠미와 함께 13개 대학, 100개 이상 매장, 300대 이상 기기에서 운영되는 솔루션으로 확장했습니다. (2026년 2월 기준)",
       tech: ["Flutter", "Dart", "Sentry", "GitHub Actions", "Slack"],
       links: [],
-      stats: { primary: "13개", primaryLabel: "도입 대학", secondary: "100+", secondaryLabel: "도입 매장", features: "설치 기기 300+" },
+      stats: {
+        primary: "13개",
+        primaryLabel: "도입 대학",
+        secondary: "100+",
+        secondaryLabel: "도입 매장",
+        features: "설치 기기 300+",
+      },
       hasDesignImages: true,
       hasHighlights: "itsmeal",
     },
@@ -355,15 +367,27 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       slug: "itsme",
       tag: "Flutter",
       title: "잇츠미 - It'sMe 2.0",
-      period: "2021.12 ~ 2026.02",
+      period: "2021.12 - 2026.02",
       description:
         "고객사와 매출, 운영 서비스가 없던 단계에서 입사 직후 2개월간 Flutter 앱을 개발해 출시했습니다. 한국외국어대학교의 첫 고객 도입에서 13개 대학으로 확장됐으며, 도입 대학 증가분을 반영한 퇴사 시점 추정치는 전체 사용자 11만 명 이상·MAU 6만 명 이상입니다. 외부 투자 없이 사업을 이어온 회사가 흑자 전환하는 시점까지 핵심 제품 개발·운영을 담당했습니다.",
       tech: ["Flutter", "Dart", "Fastlane", "Firebase", "BLoC"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=id.itsme.mobile" },
-        { label: "App Store", url: "https://apps.apple.com/kr/app/잇츠미-itsme/id1512735891" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=id.itsme.mobile",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/kr/app/잇츠미-itsme/id1512735891",
+        },
       ],
-      stats: { primary: "11만+", primaryLabel: "전체 사용자 추정", secondary: "6만+", secondaryLabel: "MAU 추정", features: "13개 대학 · 2026.02" },
+      stats: {
+        primary: "11만+",
+        primaryLabel: "전체 사용자 추정",
+        secondary: "6만+",
+        secondaryLabel: "MAU 추정",
+        features: "13개 대학 · 2026.02",
+      },
       hasAppDesignImages: true,
       hasHighlights: "itsme",
     },
@@ -374,12 +398,18 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       slug: "itsmeal",
       tag: "Flutter",
       title: "ItsMeal - It's Meal",
-      period: "2022.02 ~ 2026.02",
+      period: "2022.02 - 2026.02",
       description:
         "A store-operations platform created after concluding that an in-house product was better than integrating external POS and kiosk solutions. Scaled alongside ItsMe to 13 universities, 100+ stores, and 300+ installed devices. (As of February 2026)",
       tech: ["Flutter", "Dart", "Sentry", "GitHub Actions", "Slack"],
       links: [],
-      stats: { primary: "13", primaryLabel: "Universities", secondary: "100+", secondaryLabel: "Stores", features: "300+ installed devices" },
+      stats: {
+        primary: "13",
+        primaryLabel: "Universities",
+        secondary: "100+",
+        secondaryLabel: "Stores",
+        features: "300+ installed devices",
+      },
       hasDesignImages: true,
       hasHighlights: "itsmeal",
     },
@@ -388,15 +418,27 @@ export const majorProjectsData: LocalizedData<MajorProject[]> = {
       slug: "itsme",
       tag: "Flutter",
       title: "ItsMe - It'sMe 2.0",
-      period: "2021.12 ~ 2026.02",
+      period: "2021.12 - 2026.02",
       description:
         "Built and launched the Flutter app within two months when the company had no customers, revenue, or live service. It expanded from HUFS to 13 universities; estimates adjusted for that university growth indicate 110K+ total users and 60K+ MAU by departure. I owned core product development and operations through the point when the bootstrapped company reached profitability.",
       tech: ["Flutter", "Dart", "Fastlane", "Firebase", "BLoC"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=id.itsme.mobile" },
-        { label: "App Store", url: "https://apps.apple.com/kr/app/잇츠미-itsme/id1512735891" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=id.itsme.mobile",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/kr/app/잇츠미-itsme/id1512735891",
+        },
       ],
-      stats: { primary: "110K+", primaryLabel: "Est. users", secondary: "60K+", secondaryLabel: "Est. MAU", features: "13 universities · Feb 2026" },
+      stats: {
+        primary: "110K+",
+        primaryLabel: "Est. users",
+        secondary: "60K+",
+        secondaryLabel: "Est. MAU",
+        features: "13 universities · Feb 2026",
+      },
       hasAppDesignImages: true,
       hasHighlights: "itsme",
     },
@@ -414,17 +456,30 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       period: "2026.07 - 2026.09",
       description:
         "하이퍼노바의 AI 언어 학습 서비스입니다. Product Engineer로 합류한 직후 모바일 CI/CD를 적용해 빌드 시간을 21분대에서 6분대로 약 71% 단축했고, 일본어 학습과 단어·표현 저장 기능을 출시했습니다. 예약 통화 처리의 병목을 줄이기 위한 인프라 개선도 설계했습니다.",
-      tech: ["Flutter", "Dart", "CI/CD", "Queue", "Infrastructure", "Product Engineering"],
+      tech: [
+        "Flutter",
+        "Dart",
+        "CI/CD",
+        "Queue",
+        "Infrastructure",
+        "Product Engineering",
+      ],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=com.hypernovacorp.navatar_android" },
-        { label: "App Store", url: "https://apps.apple.com/us/app/id6511246156" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.hypernovacorp.navatar_android",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/us/app/id6511246156",
+        },
       ],
       features: [
         "모바일 CI/CD 적용 및 최적화: 빌드 21분대 → 6분대 (약 71% 단축)",
         "영어 전용 서비스에 일본어 학습 지원 추가",
         "단어·표현을 드래그해 저장하고 반복 학습하는 기능 개발",
         "1분 주기 스케줄러·판단/디스패처·큐·통화 실행 워커로 예약 통화 처리 역할 분리 설계",
-        "Flutter 앱부터 백엔드·인프라까지 연결한 Product Engineering",
+        "Flutter 앱의 학습 기능·배포 개선과 예약 통화 처리 인프라 설계를 연결한 Product Engineering",
       ],
     },
     {
@@ -432,10 +487,17 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       slug: "thats-one",
       tag: "외부 프로젝트 · DX / Full-Stack",
       title: "댓츠원 - 입시 컨설팅랩 DX 플랫폼",
-      period: "2026.05 - 2026.10",
+      period: "2026.05 - 2026.10 예정",
       description:
         "대치동 입시 컨설팅랩의 운영 전반을 디지털 전환하는 통합 플랫폼입니다. 관리자 웹, 학생용 PWA, 내부 키오스크를 구축하고 실장이 직접 수행하던 학생 상담 프로세스를 AI 기반 워크플로우로 전환하고 있으며, 2026년 10월 마무리 예정입니다.",
-      tech: ["Next.js", "React", "Spring Boot", "PostgreSQL", "PWA", "AI Automation"],
+      tech: [
+        "Next.js",
+        "React",
+        "Spring Boot",
+        "PostgreSQL",
+        "PWA",
+        "AI Automation",
+      ],
       links: [],
       features: [
         "관리자 웹·학생용 PWA·내부 키오스크 통합 구축",
@@ -443,7 +505,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "입시 상담 프로세스의 AI 기반 전환",
         "운영 요구사항 정리부터 설계·개발·배포까지 수행",
       ],
-      images: [{ src: "/images/thatsone/kiosk-landing.png", alt: "댓츠원 내부 키오스크" }],
+      images: [
+        {
+          src: "/images/thatsone/kiosk-landing.png",
+          alt: "댓츠원 내부 키오스크",
+        },
+      ],
     },
     {
       id: 19,
@@ -452,7 +519,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "한국외대 AI 학사 챗봇",
       period: "2026.08 - 현재 (2026.09 PoC)",
       description:
-        "한국외국어대학교 전자규정집과 학사 데이터를 기반으로 정확한 답변과 근거 조항을 제공하는 AI 챗봇입니다. 오픈 2주차에 DAU 약 80명, 하루 질문 약 300건을 기록하며 교육 AX PoC를 진행하고 있습니다. (2026년 9월 기준)",
+        "한국외국어대학교 전자규정집과 학사 데이터를 기반으로 학사 질문에 답변하고 근거 조항을 함께 제시하는 AI 챗봇입니다. 오픈 2주차에 DAU 약 80명, 하루 질문 약 300건을 기록하며 교육 AX PoC를 진행하고 있습니다. (2026년 9월 기준)",
       tech: ["React", "TypeScript", "FastAPI", "RAG", "LLM", "Vector Search"],
       links: [{ label: "서비스", url: "https://chat.hufs.ac.kr/" }],
       features: [
@@ -462,16 +529,21 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "낮은 신뢰도 답변의 직원 검토·승인 워크플로우",
         "질의 정규화와 회귀 테스트 기반 품질 검증",
       ],
-      images: [{ src: "/images/hufs-chatbot/og-image.png", alt: "한국외대 학사 안내 챗봇" }],
+      images: [
+        {
+          src: "/images/hufs-chatbot/og-image.png",
+          alt: "한국외대 학사 안내 챗봇",
+        },
+      ],
     },
     {
       id: 20,
       slug: "pinta-ai-ax",
-      tag: "외부 프로젝트 · AX / Automation",
-      title: "PintaAI 내부 운영 AX",
-      period: "2026.07 - 현재",
+      tag: "합류 전 외부 프로젝트 · AX / Automation",
+      title: "Pinta AI 내부 운영 AX",
+      period: "2026.07 - 2026.10",
       description:
-        "AI 에이전트와 MCP의 실행을 관찰·통제하는 미국 법인 보안 기업 PintaAI의 내부 운영 프로세스를 AX로 전환하는 프로젝트입니다. 반복 업무의 자동화 설계·구축과 일부 운영 워크플로우 이관을 진행하고 있습니다.",
+        "AI 에이전트와 MCP의 실행을 관찰·통제하는 미국 법인 보안 기업 Pinta AI에 합류하기 전 수행한 내부 운영 AX 프로젝트입니다. 반복 업무 자동화를 설계·구축하고 일부 운영 워크플로우를 클라우드 환경으로 이관했습니다.",
       tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "GCP", "LLM"],
       links: [{ label: "Website", url: "https://pinta.sh/" }],
       features: [
@@ -479,6 +551,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "문서 생성·검증과 데이터 관리 워크플로우 개선",
         "로컬 업무 도구의 클라우드 운영 환경 전환",
         "일부 자동화 흐름을 실제 운영 환경에 단계적으로 이관",
+        "프로젝트 협업을 거쳐 2026년 10월 AI Security FDE로 합류",
       ],
     },
     {
@@ -491,8 +564,14 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "윤잇 브랜드의 공식 모바일 앱입니다. PG 결제 연동, 구독 정기결제 시스템, 쿠폰 관리, 푸시 알림 설정 등 전체 커머스 기능을 개발했습니다.",
       tech: ["Flutter", "Dart", "PG결제", "FCM", "구독결제"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=co.whiteblock.yunit" },
-        { label: "App Store", url: "https://apps.apple.com/us/app/%EC%9C%A4%EC%9E%87-u-need-it/id6746188854" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=co.whiteblock.yunit",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/kr/app/%EC%9C%A4%EC%9E%87-yunit/id6746188854",
+        },
       ],
       commits: "71",
       images: [
@@ -512,7 +591,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       tech: ["Flutter", "Dart", "Kiosk", "결제연동"],
       links: [],
       commits: "16",
-      features: ["사전 협의된 KLPGA 4개 대회 현장 운영", "티켓 선택·재고 연동·결제·발권 플로우 개발"],
+      features: [
+        "사전 협의된 KLPGA 4개 대회 현장 운영",
+        "티켓 선택·재고 연동·결제·발권 플로우 개발",
+      ],
       images: [
         { src: "/images/klpga/klpga1.png", alt: "KLPGA Kiosk 1" },
         { src: "/images/klpga/klpga2.png", alt: "KLPGA Kiosk 2" },
@@ -552,8 +634,14 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "레인타운 쿠폰 서비스의 모바일 앱입니다. 디자인부터 Flutter 앱 개발, 배포, Firebase 기반 백엔드 연동까지 전체 개발을 담당했습니다.",
       tech: ["Flutter", "Dart", "Firebase", "React", "Next.js"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=kr.puze.couponmarket" },
-        { label: "App Store", url: "https://apps.apple.com/app/id6744193169" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=kr.puze.couponmarket",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/kr/app/%EB%A0%88%EC%9D%B8%ED%83%80%EC%9A%B4-%EC%BF%A0%ED%8F%B0/id6749551786",
+        },
       ],
       commits: "94",
       features: [
@@ -563,9 +651,18 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "React 기반 관리자 웹 개발",
       ],
       images: [
-        { src: "/images/raintown/raintown-mobile-1.jpeg", alt: "Raintown App 1" },
-        { src: "/images/raintown/raintown-mobile-2.jpeg", alt: "Raintown App 2" },
-        { src: "/images/raintown/raintown-mobile-3.jpeg", alt: "Raintown App 3" },
+        {
+          src: "/images/raintown/raintown-mobile-1.jpeg",
+          alt: "Raintown App 1",
+        },
+        {
+          src: "/images/raintown/raintown-mobile-2.jpeg",
+          alt: "Raintown App 2",
+        },
+        {
+          src: "/images/raintown/raintown-mobile-3.jpeg",
+          alt: "Raintown App 3",
+        },
       ],
     },
     {
@@ -618,7 +715,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       description:
         "네이버 치지직(Chzzk) 팝업스토어용 키오스크입니다. 치지직 브랜드 맞춤 UI, Face Sign 얼굴인식 결제, NR-100 시리얼 단말기 연동을 통한 잇츠미페이 결제 기능을 개발했습니다.",
       tech: ["Flutter", "Dart", "Face Sign", "Serial 통신"],
-      links: [{ label: "관련 기사", url: "https://fficial.naver.com/contentDetail/81" }],
+      links: [
+        {
+          label: "관련 기사",
+          url: "https://fficial.naver.com/contentDetail/81",
+        },
+      ],
       commits: "59",
       features: [
         "치지직 브랜드 커스텀 UI/테마 개발",
@@ -627,7 +729,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "영수증 없는 페이퍼리스 운영",
       ],
       images: [
-        { src: "/images/chzzk/메인배너_로고시안_1_0416.png", alt: "Chzzk Banner" },
+        {
+          src: "/images/chzzk/메인배너_로고시안_1_0416.png",
+          alt: "Chzzk Banner",
+        },
         { src: "/images/chzzk/Slide 16_9 - 2.png", alt: "Chzzk Kiosk 1" },
         { src: "/images/chzzk/Slide 16_9 - 9.png", alt: "Chzzk Kiosk 2" },
       ],
@@ -642,7 +747,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "로플랫 재직 시 담당한 리워드형 라이프스타일 앱입니다. Android 앱과 Flask 서버 유지보수, 매장 상세 화면 동적 지도 UI, 룰렛 이벤트 웹뷰, 쿠폰 기능 등을 개발했습니다.",
       tech: ["Kotlin", "Flask", "Python", "WebView"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=com.loplat.cashplace" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.loplat.cashplace",
+        },
       ],
       images: [
         { src: "/images/cashplace/cashplace1.webp", alt: "CashPlace 1" },
@@ -680,7 +788,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "모바일 디바이스와 블루투스 방식의 RFID 출결 리더기, 체온계, NFC가 연동되어 출결 체크와 체온 측정을 동시에 할 수 있는 서비스입니다.",
       tech: ["Kotlin", "NFC", "Coroutine", "Retrofit"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=kr.co.amansystem.athermo" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=kr.co.amansystem.athermo",
+        },
       ],
       portfolioImages: [
         { src: "/images/athermo/athermo1.jpg", alt: "Athermo Portfolio 1" },
@@ -696,10 +807,21 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       description:
         "딥러닝을 통한 가상 피팅 서비스입니다. 사용자의 사진에 다양한 옷들을 골라서 입혀볼 수 있습니다.",
       tech: ["Kotlin", "Retrofit", "FCM", "Deep Learning"],
-      links: [{ label: "관련 기사", url: "https://m.blog.naver.com/sw_maestro/221565858967" }],
+      links: [
+        {
+          label: "관련 기사",
+          url: "https://m.blog.naver.com/sw_maestro/221565858967",
+        },
+      ],
       portfolioImages: [
-        { src: "/images/everywear/everywear1.jpg", alt: "EVERYWEAR Portfolio 1" },
-        { src: "/images/everywear/everywear2.jpg", alt: "EVERYWEAR Portfolio 2" },
+        {
+          src: "/images/everywear/everywear1.jpg",
+          alt: "EVERYWEAR Portfolio 1",
+        },
+        {
+          src: "/images/everywear/everywear2.jpg",
+          alt: "EVERYWEAR Portfolio 2",
+        },
       ],
     },
     {
@@ -712,12 +834,24 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "소프트웨어 마에스트로 연수 과정에서 진행한 프로젝트로 외국인을 위한 모바일 한국어 회화 학습 서비스입니다.",
       tech: ["Kotlin", "Retrofit", "Facebook API", "Chat Bot"],
       links: [
-        { label: "YouTube", url: "https://www.youtube.com/watch?v=SdISusebco8" },
-        { label: "관련 기사", url: "https://m.blog.naver.com/sw_maestro/221321798349" },
+        {
+          label: "YouTube",
+          url: "https://www.youtube.com/watch?v=SdISusebco8",
+        },
+        {
+          label: "관련 기사",
+          url: "https://m.blog.naver.com/sw_maestro/221321798349",
+        },
       ],
       portfolioImages: [
-        { src: "/images/dodamdodam/dodamdodam1.jpg", alt: "Dodamdodam Portfolio 1" },
-        { src: "/images/dodamdodam/dodamdodam2.jpg", alt: "Dodamdodam Portfolio 2" },
+        {
+          src: "/images/dodamdodam/dodamdodam1.jpg",
+          alt: "Dodamdodam Portfolio 1",
+        },
+        {
+          src: "/images/dodamdodam/dodamdodam2.jpg",
+          alt: "Dodamdodam Portfolio 2",
+        },
       ],
     },
     {
@@ -729,8 +863,13 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       description:
         "반려동물 미디어를 공유하는 반려동물 SNS입니다. Material Design 2.0을 디자인 가이드로 UX를 설계했습니다.",
       tech: ["Android", "iOS", "Material Design 2.0"],
-      links: [{ label: "관련 기사", url: "https://www.opinionnews.co.kr/news/articleView.html?idxno=11957" }],
-      hasPdfFile: true,
+      links: [
+        {
+          label: "관련 기사",
+          url: "https://www.opinionnews.co.kr/news/articleView.html?idxno=11957",
+        },
+      ],
+      pdfFile: "/files/petfeed/PetFeed_발표.pdf",
       portfolioImages: [
         { src: "/images/petfeed/petfeed1.jpg", alt: "PetFeed Portfolio 1" },
         { src: "/images/petfeed/petfeed2.jpg", alt: "PetFeed Portfolio 2" },
@@ -760,18 +899,31 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "Heyring AI",
       period: "2026.07 - 2026.09",
       description:
-        "Hypernova's AI language-learning service. Immediately after joining as a Product Engineer, I introduced mobile CI/CD and cut build time from 21 minutes to 6 minutes (about 71%), shipped Japanese learning and drag-to-save vocabulary features, and redesigned the scheduled-call infrastructure.",
-      tech: ["Flutter", "Dart", "CI/CD", "Queue", "Infrastructure", "Product Engineering"],
+        "Hypernova's AI language-learning service. Immediately after joining as a Product Engineer, I introduced mobile CI/CD and cut build time from 21 minutes to 6 minutes (about 71%), shipped Japanese learning and drag-to-save vocabulary features, and designed an improved scheduled-call architecture.",
+      tech: [
+        "Flutter",
+        "Dart",
+        "CI/CD",
+        "Queue",
+        "Infrastructure",
+        "Product Engineering",
+      ],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=com.hypernovacorp.navatar_android" },
-        { label: "App Store", url: "https://apps.apple.com/us/app/id6511246156" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.hypernovacorp.navatar_android",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/us/app/id6511246156",
+        },
       ],
       features: [
-        "Introduced and optimized mobile CI/CD: build time from 21 to 6 minutes (about 71% faster)",
+        "Introduced and optimized mobile CI/CD: build time from 21 to 6 minutes (about 71% less build time)",
         "Expanded the English-only experience to Japanese learning",
         "Built drag-to-save and study flows for words and expressions",
-        "Separated scheduler, decision/dispatcher, queue, and call-execution worker responsibilities for scheduled calls",
-        "Product engineering across Flutter, backend, and infrastructure",
+        "Designed a scheduled-call architecture separating scheduler, decision/dispatcher, queue, and call-execution workers",
+        "Product engineering connecting Flutter learning features and delivery improvements with scheduled-call infrastructure design",
       ],
     },
     {
@@ -779,10 +931,17 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       slug: "thats-one",
       tag: "Client Project · DX / Full-Stack",
       title: "That's One - Admissions Consulting DX Platform",
-      period: "2026.05 - 2026.10",
+      period: "2026.05 - planned 2026.10",
       description:
         "An integrated platform digitizing operations for an admissions consulting lab in Daechi-dong. The internal admin web, student PWA, kiosk, and AI-assisted counseling workflow are in development, with completion planned for October 2026.",
-      tech: ["Next.js", "React", "Spring Boot", "PostgreSQL", "PWA", "AI Automation"],
+      tech: [
+        "Next.js",
+        "React",
+        "Spring Boot",
+        "PostgreSQL",
+        "PWA",
+        "AI Automation",
+      ],
       links: [],
       features: [
         "Integrated admin web, student PWA, and internal kiosk",
@@ -790,7 +949,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "AI-assisted transformation of the admissions counseling process",
         "End-to-end delivery from requirements and architecture to deployment",
       ],
-      images: [{ src: "/images/thatsone/kiosk-landing.png", alt: "That's One internal kiosk" }],
+      images: [
+        {
+          src: "/images/thatsone/kiosk-landing.png",
+          alt: "That's One internal kiosk",
+        },
+      ],
     },
     {
       id: 19,
@@ -799,7 +963,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       title: "HUFS AI Academic Chatbot",
       period: "2026.08 - Present (PoC since 2026.09)",
       description:
-        "An AI chatbot that provides accurate, citation-grounded answers from HUFS regulations and academic data. In its second week after launch, it reached about 80 DAU and 300 questions per day while the education AX PoC continued. (As of September 2026)",
+        "An AI chatbot that answers academic questions using HUFS regulations and academic data, with citations to the relevant provisions. In its second week after launch, it reached about 80 DAU and 300 questions per day while the education AX PoC continued. (As of September 2026)",
       tech: ["React", "TypeScript", "FastAPI", "RAG", "LLM", "Vector Search"],
       links: [{ label: "Service", url: "https://chat.hufs.ac.kr/" }],
       features: [
@@ -809,16 +973,21 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Staff review and approval workflow for low-confidence answers",
         "Quality validation through query normalization and regression tests",
       ],
-      images: [{ src: "/images/hufs-chatbot/og-image.png", alt: "HUFS academic information chatbot" }],
+      images: [
+        {
+          src: "/images/hufs-chatbot/og-image.png",
+          alt: "HUFS academic information chatbot",
+        },
+      ],
     },
     {
       id: 20,
       slug: "pinta-ai-ax",
-      tag: "Client Project · AX / Automation",
-      title: "PintaAI Internal Operations AX",
-      period: "2026.07 - Present",
+      tag: "Pre-Employment Client Project · AX / Automation",
+      title: "Pinta AI Internal Operations AX",
+      period: "2026.07 - 2026.10",
       description:
-        "An internal AX initiative for PintaAI, a U.S.-incorporated security company that observes and controls AI agent and MCP execution. Designing and building automation for recurring operations while gradually moving selected workflows into production.",
+        "A pre-employment internal AX initiative for Pinta AI, a U.S.-incorporated security company that observes and controls AI-agent and MCP execution. I designed recurring-work automation and moved selected workflows into cloud operations before joining as an AI Security FDE.",
       tech: ["TypeScript", "Node.js", "PostgreSQL", "Playwright", "GCP", "LLM"],
       links: [{ label: "Website", url: "https://pinta.sh/" }],
       features: [
@@ -826,6 +995,7 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Document generation, validation, and data-management workflow improvements",
         "Migration from local workflow tools to a cloud operating environment",
         "Gradual production rollout of selected automation workflows",
+        "Joined Pinta AI as an AI Security FDE in October 2026 after the project collaboration",
       ],
     },
     {
@@ -838,8 +1008,14 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Official mobile app for Yooneat brand. Developed full commerce features including PG payment integration, subscription billing system, coupon management, and push notification settings.",
       tech: ["Flutter", "Dart", "PG Payment", "FCM", "Subscription"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=co.whiteblock.yunit" },
-        { label: "App Store", url: "https://apps.apple.com/us/app/%EC%9C%A4%EC%9E%87-u-need-it/id6746188854" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=co.whiteblock.yunit",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/kr/app/%EC%9C%A4%EC%9E%87-yunit/id6746188854",
+        },
       ],
       commits: "71",
       images: [
@@ -859,7 +1035,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       tech: ["Flutter", "Dart", "Kiosk", "Payment Integration"],
       links: [],
       commits: "16",
-      features: ["On-site operation for four pre-agreed KLPGA tournaments", "Ticket selection, inventory sync, payment, and issuing flow"],
+      features: [
+        "On-site operation for four pre-agreed KLPGA tournaments",
+        "Ticket selection, inventory sync, payment, and issuing flow",
+      ],
       images: [
         { src: "/images/klpga/klpga1.png", alt: "KLPGA Kiosk 1" },
         { src: "/images/klpga/klpga2.png", alt: "KLPGA Kiosk 2" },
@@ -899,8 +1078,14 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Mobile app for Raintown coupon service. Handled entire development from design to Flutter app development, deployment, and Firebase backend integration.",
       tech: ["Flutter", "Dart", "Firebase", "React", "Next.js"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=kr.puze.couponmarket" },
-        { label: "App Store", url: "https://apps.apple.com/app/id6744193169" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=kr.puze.couponmarket",
+        },
+        {
+          label: "App Store",
+          url: "https://apps.apple.com/kr/app/%EB%A0%88%EC%9D%B8%ED%83%80%EC%9A%B4-%EC%BF%A0%ED%8F%B0/id6749551786",
+        },
       ],
       commits: "94",
       features: [
@@ -910,9 +1095,18 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "React-based admin web development",
       ],
       images: [
-        { src: "/images/raintown/raintown-mobile-1.jpeg", alt: "Raintown App 1" },
-        { src: "/images/raintown/raintown-mobile-2.jpeg", alt: "Raintown App 2" },
-        { src: "/images/raintown/raintown-mobile-3.jpeg", alt: "Raintown App 3" },
+        {
+          src: "/images/raintown/raintown-mobile-1.jpeg",
+          alt: "Raintown App 1",
+        },
+        {
+          src: "/images/raintown/raintown-mobile-2.jpeg",
+          alt: "Raintown App 2",
+        },
+        {
+          src: "/images/raintown/raintown-mobile-3.jpeg",
+          alt: "Raintown App 3",
+        },
       ],
     },
     {
@@ -965,7 +1159,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       description:
         "Kiosk for Naver Chzzk popup store. Developed Chzzk brand custom UI, Face Sign facial recognition payment, and ItsmePay payment via NR-100 serial terminal.",
       tech: ["Flutter", "Dart", "Face Sign", "Serial Communication"],
-      links: [{ label: "Related Article", url: "https://fficial.naver.com/contentDetail/81" }],
+      links: [
+        {
+          label: "Related Article",
+          url: "https://fficial.naver.com/contentDetail/81",
+        },
+      ],
       commits: "59",
       features: [
         "Chzzk brand custom UI/theme",
@@ -974,7 +1173,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Paperless operation (no receipts)",
       ],
       images: [
-        { src: "/images/chzzk/메인배너_로고시안_1_0416.png", alt: "Chzzk Banner" },
+        {
+          src: "/images/chzzk/메인배너_로고시안_1_0416.png",
+          alt: "Chzzk Banner",
+        },
         { src: "/images/chzzk/Slide 16_9 - 2.png", alt: "Chzzk Kiosk 1" },
         { src: "/images/chzzk/Slide 16_9 - 9.png", alt: "Chzzk Kiosk 2" },
       ],
@@ -989,7 +1191,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Reward-based lifestyle app maintained during Loplat tenure. Developed Android app and Flask server maintenance, dynamic map UI for store details, roulette event webview, and coupon features.",
       tech: ["Kotlin", "Flask", "Python", "WebView"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=com.loplat.cashplace" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.loplat.cashplace",
+        },
       ],
       images: [
         { src: "/images/cashplace/cashplace1.webp", alt: "CashPlace 1" },
@@ -1027,7 +1232,10 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Service that enables simultaneous attendance check and temperature measurement by integrating mobile device with Bluetooth RFID attendance reader, thermometer, and NFC.",
       tech: ["Kotlin", "NFC", "Coroutine", "Retrofit"],
       links: [
-        { label: "Play Store", url: "https://play.google.com/store/apps/details?id=kr.co.amansystem.athermo" },
+        {
+          label: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=kr.co.amansystem.athermo",
+        },
       ],
       portfolioImages: [
         { src: "/images/athermo/athermo1.jpg", alt: "Athermo Portfolio 1" },
@@ -1043,10 +1251,21 @@ export const otherProjectsData: LocalizedData<Project[]> = {
       description:
         "Virtual fitting service using deep learning. Users can try on various clothes on their photos.",
       tech: ["Kotlin", "Retrofit", "FCM", "Deep Learning"],
-      links: [{ label: "Related Article", url: "https://m.blog.naver.com/sw_maestro/221565858967" }],
+      links: [
+        {
+          label: "Related Article",
+          url: "https://m.blog.naver.com/sw_maestro/221565858967",
+        },
+      ],
       portfolioImages: [
-        { src: "/images/everywear/everywear1.jpg", alt: "EVERYWEAR Portfolio 1" },
-        { src: "/images/everywear/everywear2.jpg", alt: "EVERYWEAR Portfolio 2" },
+        {
+          src: "/images/everywear/everywear1.jpg",
+          alt: "EVERYWEAR Portfolio 1",
+        },
+        {
+          src: "/images/everywear/everywear2.jpg",
+          alt: "EVERYWEAR Portfolio 2",
+        },
       ],
     },
     {
@@ -1059,12 +1278,24 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Mobile Korean conversation learning service for foreigners, developed during Software Maestro training program.",
       tech: ["Kotlin", "Retrofit", "Facebook API", "Chat Bot"],
       links: [
-        { label: "YouTube", url: "https://www.youtube.com/watch?v=SdISusebco8" },
-        { label: "Related Article", url: "https://m.blog.naver.com/sw_maestro/221321798349" },
+        {
+          label: "YouTube",
+          url: "https://www.youtube.com/watch?v=SdISusebco8",
+        },
+        {
+          label: "Related Article",
+          url: "https://m.blog.naver.com/sw_maestro/221321798349",
+        },
       ],
       portfolioImages: [
-        { src: "/images/dodamdodam/dodamdodam1.jpg", alt: "Dodamdodam Portfolio 1" },
-        { src: "/images/dodamdodam/dodamdodam2.jpg", alt: "Dodamdodam Portfolio 2" },
+        {
+          src: "/images/dodamdodam/dodamdodam1.jpg",
+          alt: "Dodamdodam Portfolio 1",
+        },
+        {
+          src: "/images/dodamdodam/dodamdodam2.jpg",
+          alt: "Dodamdodam Portfolio 2",
+        },
       ],
     },
     {
@@ -1077,9 +1308,12 @@ export const otherProjectsData: LocalizedData<Project[]> = {
         "Pet SNS for sharing pet media. Designed UX using Material Design 2.0 as design guide.",
       tech: ["Android", "iOS", "Material Design 2.0"],
       links: [
-        { label: "Related Article", url: "https://www.opinionnews.co.kr/news/articleView.html?idxno=11957" },
+        {
+          label: "Related Article",
+          url: "https://www.opinionnews.co.kr/news/articleView.html?idxno=11957",
+        },
       ],
-      hasPdfFile: true,
+      pdfFile: "/files/petfeed/PetFeed_발표.pdf",
       portfolioImages: [
         { src: "/images/petfeed/petfeed1.jpg", alt: "PetFeed Portfolio 1" },
         { src: "/images/petfeed/petfeed2.jpg", alt: "PetFeed Portfolio 2" },
@@ -1105,12 +1339,23 @@ export const otherProjectsData: LocalizedData<Project[]> = {
 
 // 모든 프로젝트 통합 (slug로 조회용)
 export function getAllProjects(language: "ko" | "en"): Project[] {
-  const recentProjects = otherProjectsData[language].filter((project) => project.id >= 17);
-  const previousProjects = otherProjectsData[language].filter((project) => project.id < 17);
-  return [...recentProjects, ...majorProjectsData[language], ...previousProjects];
+  const recentProjects = otherProjectsData[language].filter(
+    (project) => project.id >= 17,
+  );
+  const previousProjects = otherProjectsData[language].filter(
+    (project) => project.id < 17,
+  );
+  return [
+    ...recentProjects,
+    ...majorProjectsData[language],
+    ...previousProjects,
+  ];
 }
 
-export function getProjectBySlug(slug: string, language: "ko" | "en"): Project | undefined {
+export function getProjectBySlug(
+  slug: string,
+  language: "ko" | "en",
+): Project | undefined {
   return getAllProjects(language).find((p) => p.slug === slug);
 }
 
@@ -1137,7 +1382,8 @@ export const projectSectionTexts: LocalizedData<{
   ko: {
     label: "Projects",
     title: "전체 프로젝트",
-    description: "대표 작업 외에도 제품 개발의 범위와 깊이를 보여주는 회사·외부 프로젝트",
+    description:
+      "대표 작업 외에도 제품 개발의 범위와 깊이를 보여주는 회사·외부 프로젝트",
     otherProjects: "기타 프로젝트",
     productDesign: "제품 디자인",
     appDesign: "앱 디자인",
@@ -1156,7 +1402,8 @@ export const projectSectionTexts: LocalizedData<{
   en: {
     label: "Projects",
     title: "All Projects",
-    description: "Company and external projects that show the range and depth of my product work beyond the selected cases above",
+    description:
+      "Company and external projects that show the range and depth of my product work beyond the selected cases above",
     otherProjects: "Other Projects",
     productDesign: "Product Design",
     appDesign: "App Design",

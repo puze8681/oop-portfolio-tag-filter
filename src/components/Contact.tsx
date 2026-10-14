@@ -23,7 +23,7 @@ const sectionTexts = {
 };
 
 export default function Contact() {
-  const { t, language } = useLanguage();
+  const { language } = useLanguage();
   const texts = sectionTexts[language];
 
   return (
@@ -44,14 +44,14 @@ export default function Contact() {
           href="mailto:puze8681@gmail.com"
           className="flex items-center justify-center gap-2 md:gap-3 w-full px-6 md:px-8 py-3 md:py-4 rounded-lg bg-[var(--accent-cyan)] font-mono text-sm md:text-lg font-semibold text-[var(--bg-primary)] hover:opacity-90 transition-opacity"
         >
-          <Mail className="w-4 h-4 md:w-5 md:h-5" />
+          <Mail className="w-4 h-4 md:w-5 md:h-5" aria-hidden="true" />
           puze8681@gmail.com
         </a>
         <a
           href="tel:010-9790-8310"
           className="flex items-center justify-center gap-2 md:gap-3 w-full px-6 md:px-8 py-3 md:py-4 rounded-lg border border-[var(--text-muted)] font-mono text-sm md:text-lg text-[var(--text-secondary)] hover:border-[var(--accent-cyan)] hover:text-[var(--accent-cyan)] transition-colors"
         >
-          <Phone className="w-4 h-4 md:w-5 md:h-5" />
+          <Phone className="w-4 h-4 md:w-5 md:h-5" aria-hidden="true" />
           010-9790-8310
         </a>
       </div>
@@ -66,7 +66,7 @@ export default function Contact() {
             className="flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-lg bg-[var(--bg-surface)] text-[var(--text-tertiary)] hover:text-[var(--accent-cyan)] transition-colors"
             aria-label={link.label}
           >
-            <link.icon className="w-5 h-5 md:w-6 md:h-6" />
+            <link.icon className="w-5 h-5 md:w-6 md:h-6" aria-hidden="true" />
           </a>
         ))}
       </div>

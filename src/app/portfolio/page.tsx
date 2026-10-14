@@ -25,34 +25,37 @@ export default function PortfolioPage() {
   const allProjects = getAllProjects(language);
 
   return (
-    <main className="min-h-screen flex flex-col w-full">
+    <div className="flex min-h-screen w-full flex-col">
       <Header />
 
-      <section className="flex flex-col gap-10 md:gap-14 section-padding py-16 md:py-24 w-full">
-        <div className="flex flex-col gap-4">
-          <span className="text-xs font-semibold tracking-widest text-[var(--accent-cyan)] uppercase">
-            {texts.label}
-          </span>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[var(--text-primary)] tracking-[-0.01em]">
-            {texts.title}
-          </h1>
-          <p className="text-base md:text-lg text-[var(--text-secondary)] max-w-2xl leading-relaxed">
-            {texts.description}
-          </p>
-        </div>
+      <main id="main-content" tabIndex={-1} className="w-full flex-1 focus:outline-none">
+        <section className="flex flex-col gap-10 md:gap-14 section-padding py-16 md:py-24 w-full">
+          <div className="flex flex-col gap-4">
+            <span className="text-xs font-semibold tracking-widest text-[var(--accent-cyan)] uppercase">
+              {texts.label}
+            </span>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[var(--text-primary)] tracking-[-0.01em]">
+              {texts.title}
+            </h1>
+            <p className="text-base md:text-lg text-[var(--text-secondary)] max-w-2xl leading-relaxed">
+              {texts.description}
+            </p>
+          </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {allProjects.map((project) => (
-            <ProjectCard
-              key={project.id}
-              project={project}
-              language={language}
-            />
-          ))}
-        </div>
-      </section>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {allProjects.map((project) => (
+              <ProjectCard
+                key={project.id}
+                project={project}
+                language={language}
+                headingTag="h2"
+              />
+            ))}
+          </div>
+        </section>
+      </main>
 
       <Footer />
-    </main>
+    </div>
   );
 }

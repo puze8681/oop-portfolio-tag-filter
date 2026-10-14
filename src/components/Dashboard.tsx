@@ -10,7 +10,7 @@ const overviewData = {
     title: "제품의 시작부터 운영까지 연결합니다",
     description:
       "특정 기술이나 한 제품에 머무르지 않고, 문제를 정의한 뒤 필요한 기술을 연결해 실제 사용되는 제품으로 완성합니다.",
-    proof: ["개발 경력 7년", "프로젝트 20+", "모바일 · 웹 · 백엔드", "AI/AX · 인프라"],
+    proof: ["개발 경력 7년", "프로젝트 20+", "모바일 · 웹 · 백엔드", "AI Security · FDE"],
     capabilities: [
       {
         icon: Rocket,
@@ -24,8 +24,8 @@ const overviewData = {
       },
       {
         icon: BrainCircuit,
-        title: "AI/AX 운영 전환",
-        description: "상담·학사 행정·기업 운영처럼 사람이 반복하던 업무를 실제 사용 가능한 AI 시스템으로 전환합니다.",
+        title: "고객 환경 배포와 검증",
+        description: "고객의 인프라와 보안 요구를 파악해 PoC, 기술 연동과 검증 시나리오를 실제 환경에 연결합니다.",
       },
       {
         icon: Wrench,
@@ -50,8 +50,8 @@ const overviewData = {
         index: "02",
         category: "장기 제품 · 0→1 & Scale",
         title: "잇츠미 · 잇츠밀",
-        summary: "서비스와 고객이 없던 단계에서 두 제품을 구축하고 첫 고객 확보부터 다수 대학의 장기 운영까지 기여했습니다.",
-        outcome: "첫 고객 → 13개 대학 · 흑자 전환 시점까지 핵심 제품 개발·운영",
+        summary: "잇츠미를 2개월 만에 출시해 첫 고객인 한국외대 도입으로 연결했습니다. 잇츠밀은 외부 POS·키오스크 연동 대신 자체 제품으로 구축했습니다.",
+        outcome: "첫 고객 → 13개 대학 · 흑자 전환 시점까지 핵심 제품 개발과 운영",
         action: "관련 프로젝트 보기",
         href: "#whiteblock-products",
       },
@@ -60,7 +60,7 @@ const overviewData = {
         category: "외부 프로젝트 · AI/AX",
         title: "한국외대 AI 학사 챗봇",
         summary: "학사 규정과 행정 정보를 근거와 함께 답변하고, 낮은 신뢰도의 답변을 검토하는 운영 흐름을 설계했습니다.",
-        outcome: "오픈 2주차 DAU 약 80명 · 하루 질문 약 300건",
+        outcome: "2026.09 오픈 2주차 · DAU 약 80명 · 하루 질문 약 300건",
         action: "사례 자세히 보기",
         href: "/portfolio/hufs-ai-chatbot",
       },
@@ -71,7 +71,7 @@ const overviewData = {
     title: "From product zero to reliable operations",
     description:
       "I define the problem, connect the technologies it needs, and turn it into a product people can actually use and operate.",
-    proof: ["7 years building products", "20+ projects", "Mobile · Web · Backend", "AI/AX · Infrastructure"],
+    proof: ["7 years building products", "20+ projects", "Mobile · Web · Backend", "AI Security · FDE"],
     capabilities: [
       {
         icon: Rocket,
@@ -85,8 +85,8 @@ const overviewData = {
       },
       {
         icon: BrainCircuit,
-        title: "AI for Real Operations",
-        description: "I turn repetitive work in consulting, academic administration, and business operations into usable AI systems.",
+        title: "Customer Deployment & Validation",
+        description: "I connect PoCs, technical integrations, and validation scenarios to real customer infrastructure and security requirements.",
       },
       {
         icon: Wrench,
@@ -102,8 +102,8 @@ const overviewData = {
         index: "01",
         category: "Company Project · Product Engineering",
         title: "Heyring AI",
-        summary: "Connected mobile product improvements, learning features, delivery pipelines, and scheduled-call infrastructure redesign.",
-        outcome: "Mobile build time: 21 min → 6 min · about 71% faster",
+        summary: "Delivered mobile learning features and CI/CD improvements, and proposed a redesigned architecture for scheduled-call processing.",
+        outcome: "Mobile build time: 21 min → 6 min · about 71% less build time",
         action: "View case study",
         href: "/portfolio/heyring-ai",
       },
@@ -111,7 +111,7 @@ const overviewData = {
         index: "02",
         category: "Long-Term Product · 0→1 & Scale",
         title: "ItsMe · ItsMeal",
-        summary: "Built both products before the company had a live service or customer, then helped scale them into long-term university operations.",
+        summary: "Launched ItsMe within two months to enable HUFS's adoption as the first customer, then built ItsMeal in-house instead of integrating external POS and kiosk systems.",
         outcome: "First customer → 13 universities · core product ownership through profitability",
         action: "View related projects",
         href: "#whiteblock-products",
@@ -121,7 +121,7 @@ const overviewData = {
         category: "External Project · AI/AX",
         title: "HUFS Academic AI Chatbot",
         summary: "Designed a grounded academic-information assistant and an operational review flow for low-confidence answers.",
-        outcome: "Week 2: about 80 DAU · about 300 questions per day",
+        outcome: "Sep 2026, week 2 · about 80 DAU · about 300 questions per day",
         action: "View case study",
         href: "/portfolio/hufs-ai-chatbot",
       },

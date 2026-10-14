@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Download, Loader2 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { downloadBlob } from "@/utils/downloadBlob";
 
 interface DownloadButtonProps {
   className?: string;
@@ -24,18 +25,17 @@ export default function ResumeDownloadButton({
       const { default: ResumeDocument } = await import("./ResumeDocument");
 
       const blob = await pdf(<ResumeDocument language={language} />).toBlob();
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download =
-        language === "ko" ? "박태준_이력서.pdf" : "TaejunPark_Resume.pdf";
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
+      downloadBlob(
+        blob,
+        language === "ko" ? "박태준_이력서.pdf" : "TaejunPark_Resume.pdf",
+      );
     } catch (error) {
       console.error("PDF generation failed:", error);
-      alert(language === "ko" ? "PDF 생성에 실패했습니다." : "PDF generation failed.");
+      alert(
+        language === "ko"
+          ? "PDF 생성에 실패했습니다."
+          : "PDF generation failed.",
+      );
     } finally {
       setIsGenerating(false);
     }
@@ -59,14 +59,16 @@ export default function ResumeDownloadButton({
 
   return (
     <button
+      type="button"
       onClick={handleDownload}
       disabled={isGenerating}
+      aria-busy={isGenerating}
       className={`${baseStyles} ${variantStyles} ${className}`}
     >
       {isGenerating ? (
-        <Loader2 className="w-4 h-4 animate-spin" />
+        <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
       ) : (
-        <Download className="w-4 h-4" />
+        <Download className="w-4 h-4" aria-hidden="true" />
       )}
       {buttonText}
     </button>

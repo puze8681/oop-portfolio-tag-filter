@@ -20,10 +20,12 @@ export default function ProjectPageClient({ slug }: ProjectPageClientProps) {
   }
 
   return (
-    <main className="min-h-screen flex flex-col w-full">
+    <div className="flex min-h-screen w-full flex-col">
       <Header />
-      <ProjectDetail project={project} />
+      <main id="main-content" tabIndex={-1} className="w-full flex-1 focus:outline-none">
+        <ProjectDetail project={project} />
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }

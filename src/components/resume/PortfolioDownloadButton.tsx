@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { FileText, Loader2 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { downloadBlob } from "@/utils/downloadBlob";
 
 interface PortfolioDownloadButtonProps {
   className?: string;
@@ -21,24 +22,24 @@ export default function PortfolioDownloadButton({
     try {
       // Dynamic import to avoid SSR issues
       const { pdf } = await import("@react-pdf/renderer");
-      const { default: PortfolioDocument } = await import("./PortfolioDocument");
+      const { default: PortfolioDocument } =
+        await import("./PortfolioDocument");
 
-      const blob = await pdf(<PortfolioDocument language={language} />).toBlob();
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download =
-        language === "ko" ? "박태준_포트폴리오.pdf" : "TaejunPark_Portfolio.pdf";
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
+      const blob = await pdf(
+        <PortfolioDocument language={language} />,
+      ).toBlob();
+      downloadBlob(
+        blob,
+        language === "ko"
+          ? "박태준_포트폴리오.pdf"
+          : "TaejunPark_Portfolio.pdf",
+      );
     } catch (error) {
       console.error("Portfolio PDF generation failed:", error);
       alert(
         language === "ko"
           ? "포트폴리오 PDF 생성에 실패했습니다."
-          : "Portfolio PDF generation failed."
+          : "Portfolio PDF generation failed.",
       );
     } finally {
       setIsGenerating(false);
@@ -63,14 +64,16 @@ export default function PortfolioDownloadButton({
 
   return (
     <button
+      type="button"
       onClick={handleDownload}
       disabled={isGenerating}
+      aria-busy={isGenerating}
       className={`${baseStyles} ${variantStyles} ${className}`}
     >
       {isGenerating ? (
-        <Loader2 className="w-4 h-4 animate-spin" />
+        <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
       ) : (
-        <FileText className="w-4 h-4" />
+        <FileText className="w-4 h-4" aria-hidden="true" />
       )}
       {buttonText}
     </button>

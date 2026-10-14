@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Providers from "@/components/Providers";
-
-const siteUrl = "https://puze8681.github.io";
+import { siteUrl } from "@/lib/siteMetadata";
 
 export const metadata: Metadata = {
-  title: "박태준 | Product Engineer · Mobile & AI",
+  title: "박태준 | Forward Deployment Engineer · Product Engineer",
   description:
-    "7년간 복잡한 문제와 아이디어를 실제로 운영되는 제품으로 만들어온 Product Engineer. 모바일 앱을 중심으로 웹, 백엔드, AI/AX, 인프라까지 연결합니다.",
+    "Pinta AI에 AI 보안 제품의 고객 PoC·연동·검증을 담당하는 Forward Deployment Engineer로 합류했습니다. 7년간 모바일을 중심으로 제품 전반을 연결해 왔습니다.",
   keywords: [
     "박태준",
     "개발자",
@@ -19,6 +18,9 @@ export const metadata: Metadata = {
     "모바일 개발",
     "풀스택 개발자",
     "Product Engineer",
+    "Forward Deployment Engineer",
+    "FDE",
+    "AI 보안",
     "AI",
     "RAG",
     "AX",
@@ -37,12 +39,12 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: siteUrl,
     siteName: "박태준 포트폴리오",
-    title: "박태준 | Product Engineer · Mobile & AI",
+    title: "박태준 | Forward Deployment Engineer · Product Engineer",
     description:
-      "7년간 복잡한 문제와 아이디어를 실제로 운영되는 제품으로 만들어온 Product Engineer. 모바일부터 AI·인프라까지 제품 전반을 연결합니다.",
+      "Pinta AI에 AI 보안 제품의 고객 PoC·연동·검증을 담당하는 Forward Deployment Engineer로 합류했습니다. 모바일부터 AI·인프라까지 제품 전반을 연결합니다.",
     images: [
       {
-        url: "/images/profile/profile1.jpeg",
+        url: "/images/profile/profile1.webp",
         width: 800,
         height: 800,
         alt: "박태준 프로필",
@@ -50,11 +52,11 @@ export const metadata: Metadata = {
     ],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "박태준 | Product Engineer · Mobile & AI",
+    card: "summary",
+    title: "박태준 | Forward Deployment Engineer · Product Engineer",
     description:
-      "7년간 복잡한 문제와 아이디어를 실제로 운영되는 제품으로 만들어온 Product Engineer.",
-    images: ["/images/profile/profile1.jpeg"],
+      "Pinta AI의 Forward Deployment Engineer이자 7년차 Product Engineer.",
+    images: ["/images/profile/profile1.webp"],
   },
   robots: {
     index: true,
@@ -79,8 +81,14 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+          rel="stylesheet"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>

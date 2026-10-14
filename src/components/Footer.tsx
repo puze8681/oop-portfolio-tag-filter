@@ -1,19 +1,20 @@
 "use client";
 
 import { useLanguage } from "@/contexts/LanguageContext";
+import Link from "next/link";
 
 const navLinksData = {
   ko: [
-    { label: "경력", href: "#experience" },
-    { label: "프로젝트", href: "#projects" },
-    { label: "기술 스택", href: "#skills" },
-    { label: "연락처", href: "#contact" },
+    { label: "경력", href: "/#experience" },
+    { label: "프로젝트", href: "/#projects" },
+    { label: "기술 스택", href: "/#skills" },
+    { label: "연락처", href: "/#contact" },
   ],
   en: [
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "Skills", href: "#skills" },
-    { label: "Contact", href: "#contact" },
+    { label: "Experience", href: "/#experience" },
+    { label: "Projects", href: "/#projects" },
+    { label: "Skills", href: "/#skills" },
+    { label: "Contact", href: "/#contact" },
   ],
 };
 
@@ -25,16 +26,16 @@ const connectLinks = [
 
 const sectionTexts = {
   ko: {
-    tagline1: "모바일·AI·인프라를 연결하는",
-    tagline2: "Product Engineer",
+    tagline1: "고객 환경과 제품을 연결하는",
+    tagline2: "Forward Deployment Engineer",
     navigation: "NAVIGATION",
     connect: "CONNECT",
     rights: "All rights reserved.",
     built: "Built with Next.js & Tailwind CSS",
   },
   en: {
-    tagline1: "Product Engineer",
-    tagline2: "across Mobile, AI & Infrastructure",
+    tagline1: "Forward Deployment Engineer",
+    tagline2: "connecting customer environments, products, and AI security",
     navigation: "NAVIGATION",
     connect: "CONNECT",
     rights: "All rights reserved.",
@@ -53,11 +54,15 @@ export default function Footer() {
     <footer className="flex flex-col gap-8 md:gap-12 section-padding py-10 md:py-16 w-full bg-[var(--bg-inset)]">
       <div className="flex flex-col md:flex-row md:justify-between gap-8">
         <div className="flex flex-col gap-3 md:gap-4">
-          <span className="font-mono text-lg md:text-xl font-bold text-[var(--accent-cyan)]">
+          <Link
+            href="/"
+            className="font-mono text-lg md:text-xl font-bold text-[var(--accent-cyan)]"
+          >
             &gt; taejun_
-          </span>
+          </Link>
           <p className="text-xs md:text-sm text-[var(--text-tertiary)] leading-relaxed">
-            {texts.tagline1}<br />
+            {texts.tagline1}
+            <br />
             {texts.tagline2}
           </p>
         </div>
@@ -67,13 +72,13 @@ export default function Footer() {
               {texts.navigation}
             </span>
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 className="font-mono text-xs md:text-sm text-[var(--text-secondary)] hover:text-[var(--accent-cyan)] transition-colors"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </div>
           <div className="flex flex-col gap-3 md:gap-4">
@@ -85,7 +90,11 @@ export default function Footer() {
                 key={link.label}
                 href={link.href}
                 target={link.href.startsWith("http") ? "_blank" : undefined}
-                rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                rel={
+                  link.href.startsWith("http")
+                    ? "noopener noreferrer"
+                    : undefined
+                }
                 className="font-mono text-xs md:text-sm text-[var(--text-secondary)] hover:text-[var(--accent-cyan)] transition-colors"
               >
                 {link.label}

@@ -1,8 +1,15 @@
 "use client";
 
-import { X, AlertCircle, Lightbulb, Wrench, TrendingUp, GraduationCap } from "lucide-react";
-import { useEffect, useCallback } from "react";
+import {
+  X,
+  AlertCircle,
+  Lightbulb,
+  Wrench,
+  TrendingUp,
+  GraduationCap,
+} from "lucide-react";
 import { Retrospective, retrospectiveTexts } from "@/data/retrospectives";
+import Modal from "./Modal";
 
 interface RetrospectiveModalProps {
   retrospective: Retrospective | Omit<Retrospective, "slug">;
@@ -20,26 +27,6 @@ export default function RetrospectiveModal({
   onClose,
 }: RetrospectiveModalProps) {
   const texts = retrospectiveTexts[language];
-
-  const handleKeyDown = useCallback(
-    (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    },
-    [onClose]
-  );
-
-  useEffect(() => {
-    if (isOpen) {
-      document.addEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = "hidden";
-    }
-    return () => {
-      document.removeEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = "";
-    };
-  }, [isOpen, handleKeyDown]);
-
-  if (!isOpen) return null;
 
   const sections = [
     {
@@ -85,9 +72,11 @@ export default function RetrospectiveModal({
   ];
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
-      onClick={onClose}
+    <Modal
+      isOpen={isOpen}
+      onClose={onClose}
+      label={`${projectTitle} ${texts.title}`}
+      className="bg-black/80 p-4"
     >
       <div
         className="relative w-full max-w-2xl max-h-[85vh] bg-[var(--bg-surface)] rounded-xl overflow-hidden flex flex-col"
@@ -96,18 +85,23 @@ export default function RetrospectiveModal({
         {/* 헤더 */}
         <div className="flex items-center justify-between p-5 border-b border-[var(--bg-inset)] shrink-0">
           <div className="flex flex-col gap-1">
-            <span className="text-xs font-semibold tracking-widest text-[var(--accent-cyan)] uppercase">
+            <span
+              className={`text-xs font-semibold text-[var(--accent-cyan)] ${language === "ko" ? "tracking-normal" : "tracking-widest uppercase"}`}
+            >
               {texts.title}
             </span>
-            <h3 className="text-lg md:text-xl font-bold text-[var(--text-primary)]">
+            <h2 className="text-lg md:text-xl font-bold text-[var(--text-primary)]">
               {projectTitle}
-            </h3>
+            </h2>
           </div>
           <button
+            type="button"
+            aria-label={language === "ko" ? "닫기" : "Close"}
+            data-modal-initial-focus
             onClick={onClose}
-            className="flex items-center justify-center w-10 h-10 rounded-lg hover:bg-[var(--bg-inset)] transition-colors"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg transition-colors hover:bg-[var(--bg-inset)]"
           >
-            <X className="w-5 h-5 text-[var(--text-secondary)]" />
+            <X className="w-5 h-5 text-[var(--text-secondary)]" aria-hidden="true" />
           </button>
         </div>
 
@@ -119,12 +113,14 @@ export default function RetrospectiveModal({
               className="flex flex-col gap-3 p-4 rounded-xl bg-[var(--bg-inset)]"
             >
               <div className="flex items-center gap-3">
-                <div className={`flex items-center justify-center w-8 h-8 rounded-lg ${section.bgColor}`}>
-                  <section.icon className={`w-4 h-4 ${section.color}`} />
+                <div
+                  className={`flex items-center justify-center w-8 h-8 rounded-lg ${section.bgColor}`}
+                >
+                  <section.icon className={`w-4 h-4 ${section.color}`} aria-hidden="true" />
                 </div>
-                <h4 className="text-base font-bold text-[var(--text-primary)]">
+                <h3 className="text-base font-bold text-[var(--text-primary)]">
                   {section.title}
-                </h4>
+                </h3>
               </div>
               <p className="text-sm text-[var(--text-secondary)] leading-relaxed whitespace-pre-line">
                 {section.content}
@@ -133,6 +129,6 @@ export default function RetrospectiveModal({
           ))}
         </div>
       </div>
-    </div>
+    </Modal>
   );
 }
