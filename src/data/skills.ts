@@ -22,9 +22,9 @@ export const skillsData: LocalizedData<Skill[]> = {
     },
     {
       icon: "Wrench",
-      title: "AI Security & Forward Deployment",
-      description: "Agent Runtime • MCP • PoC • LLM • RAG",
-      details: ["고객 환경 연동", "검증 시나리오", "기술 리서치"],
+      title: "AI & Automation",
+      description: "LLM • RAG • Playwright",
+      details: ["문서 기반 질의응답", "업무 자동화", "답변 품질 검증"],
     },
     {
       icon: "GitBranch",
@@ -60,9 +60,9 @@ export const skillsData: LocalizedData<Skill[]> = {
     },
     {
       icon: "Wrench",
-      title: "AI Security & Forward Deployment",
-      description: "Agent Runtime • MCP • PoC • LLM • RAG",
-      details: ["Customer Integration", "Validation Scenarios", "Technical Research"],
+      title: "AI & Automation",
+      description: "LLM • RAG • Playwright",
+      details: ["Document Q&A", "Workflow Automation", "Answer Validation"],
     },
     {
       icon: "GitBranch",

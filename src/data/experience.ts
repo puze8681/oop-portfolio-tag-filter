@@ -4,19 +4,16 @@ export const experiencesData: LocalizedData<Experience[]> = {
   ko: [
     {
       company: "Pinta AI",
-      role: "AI Security Forward Deployed Engineer",
+      role: "Forward Deployed Engineer (AI Security)",
       period: "2026.10.12 - 현재",
       projects: [
         {
-          name: "AI 에이전트 런타임 보안 고객 배포",
+          name: "현재 담당 역할",
           period: "2026.10.12 - 현재",
           description:
-            "AI 에이전트의 도구 호출과 데이터 접근을 실행 단위로 추적하고 위험한 동작을 탐지·차단하는 보안 제품의 고객 배포",
+            "AI 에이전트의 실행을 관찰하고 위험한 도구 호출과 데이터 접근을 탐지·차단하는 보안 제품",
           tasks: [
-            "고객 환경의 PoC 성공 기준과 검증 시나리오를 설계하고 수집 서버·에이전트 트래픽·탐지 룰을 연동하는 역할로 합류",
-            "CISO·보안 엔지니어링·AI 플랫폼 담당자와의 기술 미팅에서 아키텍처, 탐지 근거, 오탐과 성능 이슈를 검증하는 역할",
-            "고객사 IdP·보안 스택·배포 파이프라인의 연동 문제를 분석하고 필요한 스크립트와 커스텀 설정을 구현하는 역할",
-            "신규 에이전트·MCP·공개 보안 사고를 조사하고 현장 요구를 탐지 로직과 제품 우선순위로 연결하는 역할",
+            "고객 PoC와 기술 연동을 담당하는 FDE로 합류",
           ],
         },
       ],
@@ -155,19 +152,16 @@ export const experiencesData: LocalizedData<Experience[]> = {
   en: [
     {
       company: "Pinta AI",
-      role: "AI Security Forward Deployed Engineer",
+      role: "Forward Deployed Engineer (AI Security)",
       period: "2026.10.12 - Present",
       projects: [
         {
-          name: "Customer Deployment for AI Agent Runtime Security",
+          name: "Current Role",
           period: "2026.10.12 - Present",
           description:
-            "Customer deployment of a security product that traces AI-agent tool calls and data access at runtime and detects or blocks risky behavior",
+            "An AI-agent security product that monitors runtime activity and detects or blocks risky tool calls and data access",
           tasks: [
-            "Joined to define PoC success criteria and validation scenarios and own collector, agent-traffic, and detection-rule integration in customer environments",
-            "Role scope includes technical discussions with CISOs, security engineering leaders, and AI platform teams on architecture, evidence, false positives, and performance",
-            "Role scope includes resolving IdP, security-stack, and deployment-pipeline integrations through targeted scripts and custom configuration",
-            "Role scope includes researching agent and MCP behavior and public incidents, then translating field findings into detection logic and product priorities",
+            "Joined as a Forward Deployed Engineer focused on customer PoCs and technical integrations",
           ],
         },
       ],

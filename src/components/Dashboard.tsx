@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight, BrainCircuit, Layers3, Rocket, Wrench } from "lucide-react";
+import { ArrowUpRight, Cable, Layers3, Rocket, Wrench } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const overviewData = {
@@ -10,7 +10,7 @@ const overviewData = {
     title: "제품의 시작부터 운영까지 연결합니다",
     description:
       "특정 기술이나 한 제품에 머무르지 않고, 문제를 정의한 뒤 필요한 기술을 연결해 실제 사용되는 제품으로 완성합니다.",
-    proof: ["개발 경력 7년", "프로젝트 20+", "모바일 · 웹 · 백엔드", "AI Security · FDE"],
+    proof: ["개발 경력 7년", "프로젝트 20+", "모바일 · 웹 · 백엔드", "현재 역할 · FDE"],
     capabilities: [
       {
         icon: Rocket,
@@ -23,9 +23,9 @@ const overviewData = {
         description: "Flutter 앱을 중심으로 웹·백엔드·인프라까지 제품에 필요한 영역을 연결해 개발합니다.",
       },
       {
-        icon: BrainCircuit,
-        title: "고객 환경 배포와 검증",
-        description: "고객의 인프라와 보안 요구를 파악해 PoC, 기술 연동과 검증 시나리오를 실제 환경에 연결합니다.",
+        icon: Cable,
+        title: "외부 시스템·현장 장비 연동",
+        description: "결제·인증 서비스와 프린터·NFC 등 현장 장비를 제품 흐름에 맞게 연동합니다.",
       },
       {
         icon: Wrench,
@@ -71,7 +71,7 @@ const overviewData = {
     title: "From product zero to reliable operations",
     description:
       "I define the problem, connect the technologies it needs, and turn it into a product people can actually use and operate.",
-    proof: ["7 years building products", "20+ projects", "Mobile · Web · Backend", "AI Security · FDE"],
+    proof: ["7 years building products", "20+ projects", "Mobile · Web · Backend", "Current role · FDE"],
     capabilities: [
       {
         icon: Rocket,
@@ -84,9 +84,9 @@ const overviewData = {
         description: "Starting with Flutter, I connect web, backend, and infrastructure into one coherent product.",
       },
       {
-        icon: BrainCircuit,
-        title: "Customer Deployment & Validation",
-        description: "I connect PoCs, technical integrations, and validation scenarios to real customer infrastructure and security requirements.",
+        icon: Cable,
+        title: "External Systems & Hardware",
+        description: "I integrate payment and authentication services, printers, and NFC devices into product workflows.",
       },
       {
         icon: Wrench,
