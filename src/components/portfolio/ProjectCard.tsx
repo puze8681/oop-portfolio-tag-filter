@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { publicAsset } from "@/lib/public-assets";
 import { ArrowRight } from "lucide-react";
 import { Project } from "@/data/types";
 
@@ -30,7 +31,7 @@ export default function ProjectCard({
       {firstImage ? (
         <div className="relative aspect-video rounded-lg overflow-hidden bg-[var(--bg-inset)]">
           <Image
-            src={firstImage.src}
+            src={publicAsset(firstImage.src)}
             alt={firstImage.alt}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-300"

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { publicAsset } from "@/lib/public-assets";
 import { useState, useCallback } from "react";
 import { ProjectImage } from "@/data/types";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -46,7 +47,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
             className="relative block w-full aspect-square rounded-lg overflow-hidden bg-[var(--bg-inset)] cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-cyan)]"
           >
             <Image
-              src={image.src}
+              src={publicAsset(image.src)}
               alt={image.alt}
               fill
               className="object-contain"

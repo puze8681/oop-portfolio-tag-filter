@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { publicAsset } from "@/lib/public-assets";
 import { useLanguage } from "@/contexts/LanguageContext";
 import ResumeDownloadButton from "./resume/DownloadButton";
 import PortfolioDownloadButton from "./resume/PortfolioDownloadButton";
@@ -85,11 +86,9 @@ export default function Hero() {
         }
       >
         <Image
-          src={
-            showProfile2
-              ? "/images/profile/profile2.webp"
-              : "/images/profile/profile1.webp"
-          }
+          src={publicAsset(
+            showProfile2 ? "/images/profile/profile2.webp" : "/images/profile/profile1.webp",
+          )}
           alt={
             language === "ko"
               ? "박태준 프로필 사진"

@@ -12,6 +12,7 @@ import {
   BookOpen,
 } from "lucide-react";
 import Image from "next/image";
+import { publicAsset } from "@/lib/public-assets";
 import Link from "next/link";
 import { useState, useCallback } from "react";
 import StoreBadges from "./StoreBadges";
@@ -256,7 +257,7 @@ export default function Projects() {
                           }
                         >
                           <Image
-                            src={img.src}
+                            src={publicAsset(img.src)}
                             alt={img.alt}
                             fill
                             className="object-cover hover:scale-105 transition-transform duration-300"
@@ -293,7 +294,7 @@ export default function Projects() {
                           }
                         >
                           <Image
-                            src={img.src}
+                            src={publicAsset(img.src)}
                             alt={img.alt}
                             fill
                             className="object-cover hover:scale-105 transition-transform duration-300"
@@ -331,7 +332,7 @@ export default function Projects() {
                         onClick={() => openImageModal(itsmeDesignImages, idx)}
                       >
                         <Image
-                          src={img.src}
+                          src={publicAsset(img.src)}
                           alt={img.alt}
                           fill
                           className="object-cover hover:scale-105 transition-transform duration-300"
@@ -491,7 +492,7 @@ export default function Projects() {
                         onClick={() => openImageModal(project.images!, idx)}
                       >
                         <Image
-                          src={img.src}
+                          src={publicAsset(img.src)}
                           alt={img.alt}
                           fill
                           className="object-cover hover:scale-105 transition-transform duration-300"
@@ -518,7 +519,7 @@ export default function Projects() {
                         }
                       >
                         <Image
-                          src={img.src}
+                          src={publicAsset(img.src)}
                           alt={img.alt}
                           fill
                           className="object-cover hover:scale-105 transition-transform duration-300"

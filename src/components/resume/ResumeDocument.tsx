@@ -11,11 +11,12 @@ import {
   View,
 } from "@react-pdf/renderer";
 import { profile } from "@/data/profile";
+import { portfolioBasePath } from "@/lib/public-assets";
 import DocumentFooter from "@/components/resume/DocumentFooter";
 
 const fontBaseUrl =
   typeof window !== "undefined"
-    ? window.location.origin
+    ? `${window.location.origin}${portfolioBasePath}`
     : `${process.cwd()}/public`;
 
 Font.register({

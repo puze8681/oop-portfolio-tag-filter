@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Providers from "@/components/Providers";
 import { siteUrl } from "@/lib/siteMetadata";
+import { publicAsset } from "@/lib/public-assets";
+
+const profileImage = publicAsset("/images/profile/profile1.webp");
 
 export const metadata: Metadata = {
   title: "박태준 | Forward Deployed Engineer · Product Engineer",
@@ -37,14 +40,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ko_KR",
-    url: siteUrl,
+    url: new URL(publicAsset("/"), siteUrl).href,
     siteName: "박태준 포트폴리오",
     title: "박태준 | Forward Deployed Engineer · Product Engineer",
     description:
       "Pinta AI에 AI 보안 제품의 고객 PoC·연동·검증을 담당하는 Forward Deployed Engineer로 합류했습니다. 모바일부터 AI·인프라까지 제품 전반을 연결합니다.",
     images: [
       {
-        url: "/images/profile/profile1.webp",
+        url: profileImage,
         width: 800,
         height: 800,
         alt: "박태준 프로필",
@@ -56,18 +59,11 @@ export const metadata: Metadata = {
     title: "박태준 | Forward Deployed Engineer · Product Engineer",
     description:
       "Pinta AI의 Forward Deployed Engineer이자 7년차 Product Engineer.",
-    images: ["/images/profile/profile1.webp"],
+    images: [profileImage],
   },
   robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
+    index: false,
+    follow: false,
   },
 };
 

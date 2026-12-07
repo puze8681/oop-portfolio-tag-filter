@@ -2,6 +2,7 @@
 
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
+import { publicAsset } from "@/lib/public-assets";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Modal from "./Modal";
 
@@ -88,7 +89,7 @@ export default function ImageModal({
         onClick={(e) => e.stopPropagation()}
       >
         <Image
-          src={currentImage.src}
+          src={publicAsset(currentImage.src)}
           alt={currentImage.alt}
           width={1200}
           height={800}

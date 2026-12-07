@@ -12,11 +12,12 @@ import {
   View,
 } from "@react-pdf/renderer";
 import { profile } from "@/data/profile";
+import { portfolioBasePath } from "@/lib/public-assets";
 import DocumentFooter from "@/components/resume/DocumentFooter";
 
 const isBrowser = typeof window !== "undefined";
 const assetBase = isBrowser
-  ? window.location.origin
+  ? `${window.location.origin}${portfolioBasePath}`
   : `${process.cwd()}/public`;
 Font.register({
   family: "Pretendard",
